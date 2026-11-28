@@ -36,3 +36,6 @@
 - pkg:deb/debian/nurpawiki@1.2.4-4%2Bb48?arch=amd64
 - pkg:deb/debian/nurpawiki@1.2.4-4%2Bb48?arch=arm64
 - pkg:deb/debian/nurpawiki@1.2.4-4%2Bb48?arch=riscv64
+- pkg:deb/debian/nurpawiki@1.2.4-5%2Bb2?arch=amd64
+- pkg:deb/debian/nurpawiki@1.2.4-5%2Bb2?arch=i386
+- pkg:deb/debian/nurpawiki@1.2.4-5%2Bb2?arch=ppc64el
