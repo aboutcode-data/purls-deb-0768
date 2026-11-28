@@ -1,0 +1,4 @@
+- pkg:deb/debian/librust-linkme-impl-dev@0.3.38-1?arch=amd64
+- pkg:deb/debian/librust-linkme-impl-dev@0.3.38-1?arch=i386
+- pkg:deb/debian/librust-linkme-impl-dev@0.3.38-1?arch=ppc64el
+- pkg:deb/debian/librust-linkme-impl-dev@0.3.38-1?arch=riscv64
