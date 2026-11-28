@@ -15,3 +15,7 @@
 - pkg:deb/debian/libapache2-mod-log-slow@1.0.8-3.1?arch=ppc64el
 - pkg:deb/debian/libapache2-mod-log-slow@1.0.8-3.1?arch=riscv64
 - pkg:deb/debian/libapache2-mod-log-slow@1.0.8-3.1?arch=s390x
+- pkg:deb/debian/libapache2-mod-log-slow@1.0.8-4?arch=amd64
+- pkg:deb/debian/libapache2-mod-log-slow@1.0.8-4?arch=i386
+- pkg:deb/debian/libapache2-mod-log-slow@1.0.8-4?arch=ppc64el
+- pkg:deb/debian/libapache2-mod-log-slow@1.0.8-4?arch=riscv64
