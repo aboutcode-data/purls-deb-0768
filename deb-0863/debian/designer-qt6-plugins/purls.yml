@@ -6,6 +6,7 @@
 - pkg:deb/debian/designer-qt6-plugins@6.10.2-1?arch=ppc64el
 - pkg:deb/debian/designer-qt6-plugins@6.10.2-1?arch=riscv64
 - pkg:deb/debian/designer-qt6-plugins@6.10.2-1?arch=s390x
+- pkg:deb/debian/designer-qt6-plugins@6.11.2-3?arch=riscv64
 - pkg:deb/debian/designer-qt6-plugins@6.8.2-5?arch=amd64
 - pkg:deb/debian/designer-qt6-plugins@6.8.2-5?arch=arm64
 - pkg:deb/debian/designer-qt6-plugins@6.8.2-5?arch=armel
