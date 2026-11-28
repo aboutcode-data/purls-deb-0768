@@ -1,0 +1,6 @@
+- pkg:deb/debian/postgresql-19-pgmemcache@2.3.0-17?arch=amd64
+- pkg:deb/debian/postgresql-19-pgmemcache@2.3.0-17?arch=arm64
+- pkg:deb/debian/postgresql-19-pgmemcache@2.3.0-17?arch=loong64
+- pkg:deb/debian/postgresql-19-pgmemcache@2.3.0-17?arch=ppc64el
+- pkg:deb/debian/postgresql-19-pgmemcache@2.3.0-17?arch=riscv64
+- pkg:deb/debian/postgresql-19-pgmemcache@2.3.0-17?arch=s390x
