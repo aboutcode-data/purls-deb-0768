@@ -22,3 +22,4 @@
 - pkg:deb/debian/libcoq-record-update@0.3.6-2?arch=ppc64el
 - pkg:deb/debian/libcoq-record-update@0.3.6-2?arch=riscv64
 - pkg:deb/debian/libcoq-record-update@0.3.6-2?arch=s390x
+- pkg:deb/debian/libcoq-record-update@0.3.7-3%2Bb3?arch=riscv64

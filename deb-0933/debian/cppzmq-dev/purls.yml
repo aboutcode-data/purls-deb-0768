@@ -6,6 +6,7 @@
 - pkg:deb/debian/cppzmq-dev@4.10.0-1%2Bb2?arch=ppc64el
 - pkg:deb/debian/cppzmq-dev@4.10.0-1%2Bb2?arch=riscv64
 - pkg:deb/debian/cppzmq-dev@4.10.0-1%2Bb2?arch=s390x
+- pkg:deb/debian/cppzmq-dev@4.11.0-1?arch=riscv64
 - pkg:deb/debian/cppzmq-dev@4.9.0-1?arch=amd64
 - pkg:deb/debian/cppzmq-dev@4.9.0-1?arch=arm64
 - pkg:deb/debian/cppzmq-dev@4.9.0-1?arch=armel

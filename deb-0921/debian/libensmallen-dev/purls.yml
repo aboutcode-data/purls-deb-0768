@@ -23,3 +23,6 @@
 - pkg:deb/debian/libensmallen-dev@3.10.0-1?arch=riscv64
 - pkg:deb/debian/libensmallen-dev@3.10.0-1?arch=s390x
 - pkg:deb/debian/libensmallen-dev@3.11.1-2?arch=riscv64
+- pkg:deb/debian/libensmallen-dev@3.11.2-1?arch=amd64
+- pkg:deb/debian/libensmallen-dev@3.11.2-1?arch=i386
+- pkg:deb/debian/libensmallen-dev@3.11.2-1?arch=ppc64el
