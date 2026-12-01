@@ -1,1 +1,2 @@
 - pkg:deb/debian/libnetty-tcnative-java@2.0.28-1?arch=all
+- pkg:deb/debian/libnetty-tcnative-java@2.0.85-2?arch=all
