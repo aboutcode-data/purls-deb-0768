@@ -1,3 +1,4 @@
 - pkg:deb/debian/ruby-httparty@0.18.1-2?arch=all
 - pkg:deb/debian/ruby-httparty@0.21.0-1?arch=all
 - pkg:deb/debian/ruby-httparty@0.24.2-2?arch=all
+- pkg:deb/debian/ruby-httparty@0.25.1-1?arch=all
