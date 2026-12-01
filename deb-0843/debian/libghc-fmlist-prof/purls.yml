@@ -19,3 +19,4 @@
 - pkg:deb/debian/libghc-fmlist-prof@0.9.4-3?arch=ppc64el
 - pkg:deb/debian/libghc-fmlist-prof@0.9.4-3?arch=riscv64
 - pkg:deb/debian/libghc-fmlist-prof@0.9.4-3?arch=s390x
+- pkg:deb/debian/libghc-fmlist-prof@0.9.5-1?arch=riscv64
