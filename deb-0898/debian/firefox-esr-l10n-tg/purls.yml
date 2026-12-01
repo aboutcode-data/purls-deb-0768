@@ -8,3 +8,4 @@
 - pkg:deb/debian/firefox-esr-l10n-tg@153.5.1esr-1?arch=all
 - pkg:deb/debian/firefox-esr-l10n-tg@153.5.1esr-1~deb13u1?arch=all
 - pkg:deb/debian/firefox-esr-l10n-tg@153.6.0esr-1?arch=all
+- pkg:deb/debian/firefox-esr-l10n-tg@153.8.0esr-2?arch=all
