@@ -13,3 +13,4 @@
 - pkg:deb/debian/wasix-libc@2025.12.24.1%2Bds-1?arch=ppc64el
 - pkg:deb/debian/wasix-libc@2025.12.24.1%2Bds-1?arch=riscv64
 - pkg:deb/debian/wasix-libc@2025.12.24.1%2Bds-1?arch=s390x
+- pkg:deb/debian/wasix-libc@2026.10.02.1%2Bds-1?arch=riscv64
