@@ -26,3 +26,4 @@
 - pkg:deb/debian/pcp-testsuite@7.0.5-1?arch=ppc64el
 - pkg:deb/debian/pcp-testsuite@7.0.5-1?arch=riscv64
 - pkg:deb/debian/pcp-testsuite@7.0.5-1?arch=s390x
+- pkg:deb/debian/pcp-testsuite@7.2.3-2?arch=riscv64

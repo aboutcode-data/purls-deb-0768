@@ -35,3 +35,4 @@
 - pkg:deb/debian/pdns-backend-pgsql@5.1.5-1?arch=ppc64el
 - pkg:deb/debian/pdns-backend-pgsql@5.1.5-1?arch=riscv64
 - pkg:deb/debian/pdns-backend-pgsql@5.1.5-1?arch=s390x
+- pkg:deb/debian/pdns-backend-pgsql@5.1.7-1?arch=riscv64
