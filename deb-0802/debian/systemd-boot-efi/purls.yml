@@ -29,3 +29,8 @@
 - pkg:deb/debian/systemd-boot-efi@262.1-1?arch=i386
 - pkg:deb/debian/systemd-boot-efi@262.1-1?arch=loong64
 - pkg:deb/debian/systemd-boot-efi@262.1-1?arch=riscv64
+- pkg:deb/debian/systemd-boot-efi@263~rc1-2?arch=amd64
+- pkg:deb/debian/systemd-boot-efi@263~rc1-2?arch=arm64
+- pkg:deb/debian/systemd-boot-efi@263~rc1-2?arch=armhf
+- pkg:deb/debian/systemd-boot-efi@263~rc1-2?arch=i386
+- pkg:deb/debian/systemd-boot-efi@263~rc1-2?arch=loong64
