@@ -36,6 +36,7 @@
 - pkg:deb/debian/rust-analyzer@1.97.1%2Bdfsg1-1~bpo13%2B1?arch=armhf
 - pkg:deb/debian/rust-analyzer@1.97.1%2Bdfsg1-1~bpo13%2B1?arch=i386
 - pkg:deb/debian/rust-analyzer@1.97.1%2Bdfsg1-1~bpo13%2B1?arch=ppc64el
+- pkg:deb/debian/rust-analyzer@1.97.1%2Bdfsg1-1~bpo13%2B1?arch=riscv64
 - pkg:deb/debian/rust-analyzer@1.97.1%2Bdfsg1-1~bpo13%2B1?arch=s390x
 - pkg:deb/debian/rust-analyzer@1.98.1%2Bdfsg1-1~exp1?arch=amd64
 - pkg:deb/debian/rust-analyzer@1.98.1%2Bdfsg1-1~exp1?arch=arm64

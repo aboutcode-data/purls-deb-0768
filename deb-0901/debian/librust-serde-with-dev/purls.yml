@@ -13,3 +13,4 @@
 - pkg:deb/debian/librust-serde-with-dev@3.12.0-2?arch=ppc64el
 - pkg:deb/debian/librust-serde-with-dev@3.12.0-2?arch=riscv64
 - pkg:deb/debian/librust-serde-with-dev@3.12.0-2?arch=s390x
+- pkg:deb/debian/librust-serde-with-dev@3.25.0-1?arch=riscv64

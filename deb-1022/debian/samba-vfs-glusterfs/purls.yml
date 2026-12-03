@@ -34,4 +34,5 @@
 - pkg:deb/debian/samba-vfs-glusterfs@4.25.2%2Bdfsg-1?arch=arm64
 - pkg:deb/debian/samba-vfs-glusterfs@4.25.2%2Bdfsg-1?arch=loong64
 - pkg:deb/debian/samba-vfs-glusterfs@4.25.2%2Bdfsg-1?arch=ppc64el
+- pkg:deb/debian/samba-vfs-glusterfs@4.25.2%2Bdfsg-1?arch=riscv64
 - pkg:deb/debian/samba-vfs-glusterfs@4.25.2%2Bdfsg-1?arch=s390x
