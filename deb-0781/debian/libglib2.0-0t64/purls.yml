@@ -25,3 +25,6 @@
 - pkg:deb/debian/libglib2.0-0t64@2.90.2-1?arch=arm64
 - pkg:deb/debian/libglib2.0-0t64@2.90.2-1?arch=armhf
 - pkg:deb/debian/libglib2.0-0t64@2.90.2-1?arch=i386
+- pkg:deb/debian/libglib2.0-0t64@2.90.2-1?arch=loong64
+- pkg:deb/debian/libglib2.0-0t64@2.90.2-1?arch=ppc64el
+- pkg:deb/debian/libglib2.0-0t64@2.90.2-1?arch=s390x

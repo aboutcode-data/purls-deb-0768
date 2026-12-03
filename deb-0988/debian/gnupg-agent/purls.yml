@@ -3,3 +3,4 @@
 - pkg:deb/debian/gnupg-agent@2.4.7-21?arch=all
 - pkg:deb/debian/gnupg-agent@2.4.8-4?arch=all
 - pkg:deb/debian/gnupg-agent@2.4.9-2?arch=all
+- pkg:deb/debian/gnupg-agent@2.4.9-9?arch=all
