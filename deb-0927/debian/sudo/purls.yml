@@ -7,6 +7,14 @@
 - pkg:deb/debian/sudo@1.9.13p3-1%2Bdeb12u2?arch=mipsel
 - pkg:deb/debian/sudo@1.9.13p3-1%2Bdeb12u2?arch=ppc64el
 - pkg:deb/debian/sudo@1.9.13p3-1%2Bdeb12u2?arch=s390x
+- pkg:deb/debian/sudo@1.9.16p2-3%2Bdeb13u6?arch=amd64
+- pkg:deb/debian/sudo@1.9.16p2-3%2Bdeb13u6?arch=arm64
+- pkg:deb/debian/sudo@1.9.16p2-3%2Bdeb13u6?arch=armel
+- pkg:deb/debian/sudo@1.9.16p2-3%2Bdeb13u6?arch=armhf
+- pkg:deb/debian/sudo@1.9.16p2-3%2Bdeb13u6?arch=i386
+- pkg:deb/debian/sudo@1.9.16p2-3%2Bdeb13u6?arch=ppc64el
+- pkg:deb/debian/sudo@1.9.16p2-3%2Bdeb13u6?arch=riscv64
+- pkg:deb/debian/sudo@1.9.16p2-3%2Bdeb13u6?arch=s390x
 - pkg:deb/debian/sudo@1.9.16p2-3?arch=amd64
 - pkg:deb/debian/sudo@1.9.16p2-3?arch=arm64
 - pkg:deb/debian/sudo@1.9.16p2-3?arch=armel
