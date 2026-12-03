@@ -19,3 +19,10 @@
 - pkg:deb/debian/libghc-psqueues-dev@0.2.8.0-1?arch=ppc64el
 - pkg:deb/debian/libghc-psqueues-dev@0.2.8.0-1?arch=riscv64
 - pkg:deb/debian/libghc-psqueues-dev@0.2.8.0-1?arch=s390x
+- pkg:deb/debian/libghc-psqueues-dev@0.2.8.3-1%2Bb2?arch=amd64
+- pkg:deb/debian/libghc-psqueues-dev@0.2.8.3-1%2Bb2?arch=arm64
+- pkg:deb/debian/libghc-psqueues-dev@0.2.8.3-1%2Bb2?arch=armhf
+- pkg:deb/debian/libghc-psqueues-dev@0.2.8.3-1%2Bb2?arch=i386
+- pkg:deb/debian/libghc-psqueues-dev@0.2.8.3-1%2Bb2?arch=loong64
+- pkg:deb/debian/libghc-psqueues-dev@0.2.8.3-1%2Bb2?arch=ppc64el
+- pkg:deb/debian/libghc-psqueues-dev@0.2.8.3-1%2Bb2?arch=s390x

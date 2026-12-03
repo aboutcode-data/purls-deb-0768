@@ -25,4 +25,5 @@
 - pkg:deb/debian/libghc-onetuple-dev@0.4.3-1?arch=i386
 - pkg:deb/debian/libghc-onetuple-dev@0.4.3-1?arch=loong64
 - pkg:deb/debian/libghc-onetuple-dev@0.4.3-1?arch=ppc64el
+- pkg:deb/debian/libghc-onetuple-dev@0.4.3-1?arch=riscv64
 - pkg:deb/debian/libghc-onetuple-dev@0.4.3-1?arch=s390x

@@ -25,4 +25,5 @@
 - pkg:deb/debian/libghc-old-time-prof@1.1.1.0-1?arch=i386
 - pkg:deb/debian/libghc-old-time-prof@1.1.1.0-1?arch=loong64
 - pkg:deb/debian/libghc-old-time-prof@1.1.1.0-1?arch=ppc64el
+- pkg:deb/debian/libghc-old-time-prof@1.1.1.0-1?arch=riscv64
 - pkg:deb/debian/libghc-old-time-prof@1.1.1.0-1?arch=s390x
