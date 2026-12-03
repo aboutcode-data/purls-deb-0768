@@ -8,3 +8,4 @@
 - pkg:deb/debian/cpp-13-s390x-linux-gnu@13.4.0-4cross1?arch=arm64
 - pkg:deb/debian/cpp-13-s390x-linux-gnu@13.4.0-4cross1?arch=i386
 - pkg:deb/debian/cpp-13-s390x-linux-gnu@13.4.0-4cross1?arch=ppc64el
+- pkg:deb/debian/cpp-13-s390x-linux-gnu@13.5.0-5?arch=s390x

@@ -3,3 +3,5 @@
 - pkg:deb/debian/gcc-13-hppa64-linux-gnu@13.4.0-4?arch=amd64
 - pkg:deb/debian/gcc-13-hppa64-linux-gnu@13.4.0-4?arch=i386
 - pkg:deb/debian/gcc-13-hppa64-linux-gnu@13.5.0-4?arch=i386
+- pkg:deb/debian/gcc-13-hppa64-linux-gnu@13.5.0-5?arch=amd64
+- pkg:deb/debian/gcc-13-hppa64-linux-gnu@13.5.0-5?arch=i386
