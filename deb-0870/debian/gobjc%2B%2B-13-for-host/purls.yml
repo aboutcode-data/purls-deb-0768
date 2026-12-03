@@ -15,3 +15,6 @@
 - pkg:deb/debian/gobjc%2B%2B-13-for-host@13.4.0-4?arch=s390x
 - pkg:deb/debian/gobjc%2B%2B-13-for-host@13.5.0-3?arch=riscv64
 - pkg:deb/debian/gobjc%2B%2B-13-for-host@13.5.0-4?arch=i386
+- pkg:deb/debian/gobjc%2B%2B-13-for-host@13.5.0-5?arch=amd64
+- pkg:deb/debian/gobjc%2B%2B-13-for-host@13.5.0-5?arch=i386
+- pkg:deb/debian/gobjc%2B%2B-13-for-host@13.5.0-5?arch=s390x
