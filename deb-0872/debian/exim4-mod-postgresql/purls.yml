@@ -14,3 +14,6 @@
 - pkg:deb/debian/exim4-mod-postgresql@4.100.1-4~bpo13%2B1?arch=i386
 - pkg:deb/debian/exim4-mod-postgresql@4.100.1-4~bpo13%2B1?arch=ppc64el
 - pkg:deb/debian/exim4-mod-postgresql@4.100.1-4~bpo13%2B1?arch=s390x
+- pkg:deb/debian/exim4-mod-postgresql@4.100.1-6?arch=riscv64
+- pkg:deb/debian/exim4-mod-postgresql@4.100.1-6~bpo13%2B1?arch=amd64
+- pkg:deb/debian/exim4-mod-postgresql@4.100.1-6~bpo13%2B1?arch=i386
