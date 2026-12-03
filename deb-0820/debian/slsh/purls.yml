@@ -26,3 +26,10 @@
 - pkg:deb/debian/slsh@2.3.3-5%2Bb3?arch=ppc64el
 - pkg:deb/debian/slsh@2.3.3-5%2Bb3?arch=riscv64
 - pkg:deb/debian/slsh@2.3.3-5%2Bb3?arch=s390x
+- pkg:deb/debian/slsh@2.3.3-7?arch=amd64
+- pkg:deb/debian/slsh@2.3.3-7?arch=arm64
+- pkg:deb/debian/slsh@2.3.3-7?arch=armhf
+- pkg:deb/debian/slsh@2.3.3-7?arch=i386
+- pkg:deb/debian/slsh@2.3.3-7?arch=loong64
+- pkg:deb/debian/slsh@2.3.3-7?arch=ppc64el
+- pkg:deb/debian/slsh@2.3.3-7?arch=s390x
