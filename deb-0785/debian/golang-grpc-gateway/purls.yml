@@ -26,3 +26,4 @@
 - pkg:deb/debian/golang-grpc-gateway@2.20.0-2%2Bb11?arch=ppc64el
 - pkg:deb/debian/golang-grpc-gateway@2.20.0-2%2Bb11?arch=riscv64
 - pkg:deb/debian/golang-grpc-gateway@2.20.0-2%2Bb11?arch=s390x
+- pkg:deb/debian/golang-grpc-gateway@2.30.0-1%2Bb1?arch=riscv64

@@ -1,1 +1,2 @@
 - pkg:deb/debian/golang-github-inetaf-tcpproxy-dev@0.0~git20231102.2862066-2?arch=all
+- pkg:deb/debian/golang-github-inetaf-tcpproxy-dev@0.0~git20260515.c159a60-1?arch=all

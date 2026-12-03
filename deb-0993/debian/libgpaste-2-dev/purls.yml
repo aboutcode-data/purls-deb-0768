@@ -30,3 +30,8 @@
 - pkg:deb/debian/libgpaste-2-dev@51.0-4?arch=loong64
 - pkg:deb/debian/libgpaste-2-dev@51.0-4?arch=ppc64el
 - pkg:deb/debian/libgpaste-2-dev@51.0-4?arch=s390x
+- pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=amd64
+- pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=arm64
+- pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=armhf
+- pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=i386
+- pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=loong64
