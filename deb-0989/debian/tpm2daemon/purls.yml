@@ -20,3 +20,10 @@
 - pkg:deb/debian/tpm2daemon@2.4.9-2?arch=loong64
 - pkg:deb/debian/tpm2daemon@2.4.9-2?arch=ppc64el
 - pkg:deb/debian/tpm2daemon@2.4.9-2?arch=s390x
+- pkg:deb/debian/tpm2daemon@2.4.9-9?arch=amd64
+- pkg:deb/debian/tpm2daemon@2.4.9-9?arch=arm64
+- pkg:deb/debian/tpm2daemon@2.4.9-9?arch=armhf
+- pkg:deb/debian/tpm2daemon@2.4.9-9?arch=i386
+- pkg:deb/debian/tpm2daemon@2.4.9-9?arch=loong64
+- pkg:deb/debian/tpm2daemon@2.4.9-9?arch=ppc64el
+- pkg:deb/debian/tpm2daemon@2.4.9-9?arch=s390x
