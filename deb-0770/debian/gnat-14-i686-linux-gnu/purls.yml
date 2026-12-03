@@ -8,3 +8,4 @@
 - pkg:deb/debian/gnat-14-i686-linux-gnu@14.3.0-8cross1?arch=arm64
 - pkg:deb/debian/gnat-14-i686-linux-gnu@14.3.0-8cross1?arch=ppc64el
 - pkg:deb/debian/gnat-14-i686-linux-gnu@14.3.0-8cross1?arch=s390x
+- pkg:deb/debian/gnat-14-i686-linux-gnu@14.4.0-6?arch=i386
