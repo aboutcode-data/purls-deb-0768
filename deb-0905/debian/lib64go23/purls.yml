@@ -1,2 +1,3 @@
 - pkg:deb/debian/lib64go23@14.2.0-19?arch=i386
 - pkg:deb/debian/lib64go23@14.3.0-10?arch=i386
+- pkg:deb/debian/lib64go23@14.4.0-6?arch=i386
