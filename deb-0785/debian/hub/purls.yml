@@ -26,3 +26,4 @@
 - pkg:deb/debian/hub@2.14.2~ds1-2%2Bb1?arch=ppc64el
 - pkg:deb/debian/hub@2.14.2~ds1-2%2Bb1?arch=riscv64
 - pkg:deb/debian/hub@2.14.2~ds1-2%2Bb1?arch=s390x
+- pkg:deb/debian/hub@2.14.2~ds2-1%2Bb1?arch=riscv64

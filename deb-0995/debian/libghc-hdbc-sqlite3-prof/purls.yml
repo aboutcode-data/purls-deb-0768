@@ -6,6 +6,13 @@
 - pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-11?arch=ppc64el
 - pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-11?arch=riscv64
 - pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-11?arch=s390x
+- pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-12%2Bb3?arch=amd64
+- pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-12%2Bb3?arch=armhf
+- pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-12%2Bb3?arch=i386
+- pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-12%2Bb3?arch=loong64
+- pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-12%2Bb3?arch=ppc64el
+- pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-12%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-12%2Bb4?arch=arm64
 - pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-8%2Bb1?arch=amd64
 - pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-8%2Bb1?arch=arm64
 - pkg:deb/debian/libghc-hdbc-sqlite3-prof@2.3.3.1-8%2Bb1?arch=armhf
