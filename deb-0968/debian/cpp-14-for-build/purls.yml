@@ -1,2 +1,3 @@
 - pkg:deb/debian/cpp-14-for-build@14.2.0-19?arch=all
 - pkg:deb/debian/cpp-14-for-build@14.3.0-10?arch=all
+- pkg:deb/debian/cpp-14-for-build@14.4.0-6?arch=all
