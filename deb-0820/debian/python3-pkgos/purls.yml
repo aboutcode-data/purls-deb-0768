@@ -2,3 +2,5 @@
 - pkg:deb/debian/python3-pkgos@157?arch=all
 - pkg:deb/debian/python3-pkgos@158?arch=all
 - pkg:deb/debian/python3-pkgos@160?arch=all
+- pkg:deb/debian/python3-pkgos@161?arch=all
+- pkg:deb/debian/python3-pkgos@162?arch=all

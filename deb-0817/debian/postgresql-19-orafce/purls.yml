@@ -3,4 +3,5 @@
 - pkg:deb/debian/postgresql-19-orafce@4.17.3-1?arch=arm64
 - pkg:deb/debian/postgresql-19-orafce@4.17.3-1?arch=loong64
 - pkg:deb/debian/postgresql-19-orafce@4.17.3-1?arch=ppc64el
+- pkg:deb/debian/postgresql-19-orafce@4.17.3-1?arch=riscv64
 - pkg:deb/debian/postgresql-19-orafce@4.17.3-1?arch=s390x
