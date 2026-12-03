@@ -46,4 +46,5 @@
 - pkg:deb/debian/odbc-postgresql@18.00.0008-1?arch=i386
 - pkg:deb/debian/odbc-postgresql@18.00.0008-1?arch=loong64
 - pkg:deb/debian/odbc-postgresql@18.00.0008-1?arch=ppc64el
+- pkg:deb/debian/odbc-postgresql@18.00.0008-1?arch=riscv64
 - pkg:deb/debian/odbc-postgresql@18.00.0008-1?arch=s390x

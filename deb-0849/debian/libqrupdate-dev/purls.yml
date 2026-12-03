@@ -22,3 +22,4 @@
 - pkg:deb/debian/libqrupdate-dev@1.1.5-2?arch=ppc64el
 - pkg:deb/debian/libqrupdate-dev@1.1.5-2?arch=riscv64
 - pkg:deb/debian/libqrupdate-dev@1.1.5-2?arch=s390x
+- pkg:deb/debian/libqrupdate-dev@1.3.1-1?arch=riscv64
