@@ -33,3 +33,8 @@
 - pkg:deb/debian/liferea@2.0.3%2Bds-1?arch=loong64
 - pkg:deb/debian/liferea@2.0.3%2Bds-1?arch=ppc64el
 - pkg:deb/debian/liferea@2.0.3%2Bds-1?arch=riscv64
+- pkg:deb/debian/liferea@2.0.4%2Bds-2?arch=arm64
+- pkg:deb/debian/liferea@2.0.4%2Bds-2?arch=armhf
+- pkg:deb/debian/liferea@2.0.4%2Bds-2?arch=i386
+- pkg:deb/debian/liferea@2.0.4%2Bds-2?arch=ppc64el
+- pkg:deb/debian/liferea@2.0.4%2Bds-2?arch=riscv64
