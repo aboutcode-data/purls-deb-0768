@@ -3,3 +3,4 @@
 - pkg:deb/debian/lollypop@1.4.41-1?arch=all
 - pkg:deb/debian/lollypop@1.4.44-2?arch=all
 - pkg:deb/debian/lollypop@1.4.47-1?arch=all
+- pkg:deb/debian/lollypop@1.4.49-1?arch=all
