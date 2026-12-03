@@ -11,3 +11,4 @@
 - pkg:deb/debian/libequinox-executable-jni@3.8.2200%2Beclipse4.29-2?arch=arm64
 - pkg:deb/debian/libequinox-executable-jni@3.8.2200%2Beclipse4.29-2?arch=ppc64el
 - pkg:deb/debian/libequinox-executable-jni@3.8.2200%2Beclipse4.29-2?arch=riscv64
+- pkg:deb/debian/libequinox-executable-jni@3.8.3300%2Beclipse4.40-1?arch=riscv64
