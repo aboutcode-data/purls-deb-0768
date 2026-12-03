@@ -16,3 +16,4 @@
 - pkg:deb/debian/cd5@0.1-6?arch=loong64
 - pkg:deb/debian/cd5@0.1-6?arch=ppc64el
 - pkg:deb/debian/cd5@0.1-6?arch=s390x
+- pkg:deb/debian/cd5@0.1-7?arch=riscv64

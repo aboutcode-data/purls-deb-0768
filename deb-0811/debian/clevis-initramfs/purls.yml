@@ -27,3 +27,4 @@
 - pkg:deb/debian/clevis-initramfs@24-1?arch=ppc64el
 - pkg:deb/debian/clevis-initramfs@24-1?arch=riscv64
 - pkg:deb/debian/clevis-initramfs@24-1?arch=s390x
+- pkg:deb/debian/clevis-initramfs@25-1?arch=riscv64

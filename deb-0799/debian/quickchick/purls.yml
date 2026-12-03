@@ -29,3 +29,4 @@
 - pkg:deb/debian/quickchick@2.2.0-3%2Bb3?arch=ppc64el
 - pkg:deb/debian/quickchick@2.2.0-3%2Bb3?arch=riscv64
 - pkg:deb/debian/quickchick@2.2.0-3%2Bb3?arch=s390x
+- pkg:deb/debian/quickchick@2.2.0-3%2Bb6?arch=riscv64
