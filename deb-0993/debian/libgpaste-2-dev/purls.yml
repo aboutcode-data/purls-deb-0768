@@ -35,3 +35,4 @@
 - pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=armhf
 - pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=i386
 - pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=loong64
+- pkg:deb/debian/libgpaste-2-dev@51.3-2?arch=ppc64el
