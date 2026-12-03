@@ -11,6 +11,14 @@
 - pkg:deb/debian/libsdl2-image-dev@2.6.3%2Bdfsg-1?arch=mipsel
 - pkg:deb/debian/libsdl2-image-dev@2.6.3%2Bdfsg-1?arch=ppc64el
 - pkg:deb/debian/libsdl2-image-dev@2.6.3%2Bdfsg-1?arch=s390x
+- pkg:deb/debian/libsdl2-image-dev@2.8.12%2Bdfsg-3?arch=amd64
+- pkg:deb/debian/libsdl2-image-dev@2.8.12%2Bdfsg-3?arch=arm64
+- pkg:deb/debian/libsdl2-image-dev@2.8.12%2Bdfsg-3?arch=armhf
+- pkg:deb/debian/libsdl2-image-dev@2.8.12%2Bdfsg-3?arch=i386
+- pkg:deb/debian/libsdl2-image-dev@2.8.12%2Bdfsg-3?arch=loong64
+- pkg:deb/debian/libsdl2-image-dev@2.8.12%2Bdfsg-3?arch=ppc64el
+- pkg:deb/debian/libsdl2-image-dev@2.8.12%2Bdfsg-3?arch=riscv64
+- pkg:deb/debian/libsdl2-image-dev@2.8.12%2Bdfsg-3?arch=s390x
 - pkg:deb/debian/libsdl2-image-dev@2.8.8%2Bdfsg-1?arch=amd64
 - pkg:deb/debian/libsdl2-image-dev@2.8.8%2Bdfsg-1?arch=arm64
 - pkg:deb/debian/libsdl2-image-dev@2.8.8%2Bdfsg-1?arch=armel
