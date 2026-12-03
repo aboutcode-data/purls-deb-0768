@@ -6,6 +6,8 @@
 - pkg:deb/debian/libghc-stream-dev@0.4.7.2-10?arch=ppc64el
 - pkg:deb/debian/libghc-stream-dev@0.4.7.2-10?arch=riscv64
 - pkg:deb/debian/libghc-stream-dev@0.4.7.2-10?arch=s390x
+- pkg:deb/debian/libghc-stream-dev@0.4.7.2-11%2Bb2?arch=amd64
+- pkg:deb/debian/libghc-stream-dev@0.4.7.2-11%2Bb2?arch=arm64
 - pkg:deb/debian/libghc-stream-dev@0.4.7.2-7%2Bb2?arch=amd64
 - pkg:deb/debian/libghc-stream-dev@0.4.7.2-7%2Bb2?arch=arm64
 - pkg:deb/debian/libghc-stream-dev@0.4.7.2-7%2Bb2?arch=armhf
