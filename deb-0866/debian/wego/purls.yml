@@ -13,3 +13,4 @@
 - pkg:deb/debian/wego@2.3-2%2Bb7?arch=ppc64el
 - pkg:deb/debian/wego@2.3-2%2Bb7?arch=riscv64
 - pkg:deb/debian/wego@2.3-2%2Bb7?arch=s390x
+- pkg:deb/debian/wego@2.4-2%2Bb1?arch=riscv64
