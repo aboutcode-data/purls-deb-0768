@@ -1,2 +1,3 @@
 - pkg:deb/debian/macaulay2-jupyter-kernel@0.6.7~beta-3?arch=all
 - pkg:deb/debian/macaulay2-jupyter-kernel@0.6.7~beta-4?arch=all
+- pkg:deb/debian/macaulay2-jupyter-kernel@0.8.3-1?arch=all
