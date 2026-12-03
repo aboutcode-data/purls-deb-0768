@@ -8,6 +8,7 @@
 - pkg:deb/debian/libghc-hsopenssl-dev@0.11.7.11-1?arch=i386
 - pkg:deb/debian/libghc-hsopenssl-dev@0.11.7.11-1?arch=loong64
 - pkg:deb/debian/libghc-hsopenssl-dev@0.11.7.11-1?arch=ppc64el
+- pkg:deb/debian/libghc-hsopenssl-dev@0.11.7.11-1?arch=riscv64
 - pkg:deb/debian/libghc-hsopenssl-dev@0.11.7.11-1?arch=s390x
 - pkg:deb/debian/libghc-hsopenssl-dev@0.11.7.2-2%2Bb1?arch=arm64
 - pkg:deb/debian/libghc-hsopenssl-dev@0.11.7.2-2%2Bb1?arch=i386
