@@ -42,3 +42,6 @@
 - pkg:deb/debian/git@2.51.0-1?arch=ppc64el
 - pkg:deb/debian/git@2.51.0-1?arch=riscv64
 - pkg:deb/debian/git@2.51.0-1?arch=s390x
+- pkg:deb/debian/git@2.53.0-1~bpo13%2B1?arch=arm64
+- pkg:deb/debian/git@2.53.0-1~bpo13%2B1?arch=armel
+- pkg:deb/debian/git@2.53.0-1~bpo13%2B1?arch=armhf
