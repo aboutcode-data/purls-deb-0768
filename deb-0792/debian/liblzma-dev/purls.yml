@@ -26,3 +26,5 @@
 - pkg:deb/debian/liblzma-dev@5.8.1-2?arch=ppc64el
 - pkg:deb/debian/liblzma-dev@5.8.1-2?arch=riscv64
 - pkg:deb/debian/liblzma-dev@5.8.1-2?arch=s390x
+- pkg:deb/debian/liblzma-dev@5.8.5-1?arch=i386
+- pkg:deb/debian/liblzma-dev@5.8.5-1?arch=ppc64el

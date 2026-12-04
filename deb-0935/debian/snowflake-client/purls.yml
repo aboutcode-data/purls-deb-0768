@@ -5,6 +5,7 @@
 - pkg:deb/debian/snowflake-client@2.10.1-1%2Bb1?arch=ppc64el
 - pkg:deb/debian/snowflake-client@2.10.1-1%2Bb1?arch=riscv64
 - pkg:deb/debian/snowflake-client@2.10.1-1%2Bb1?arch=s390x
+- pkg:deb/debian/snowflake-client@2.10.1-2%2Bb2?arch=riscv64
 - pkg:deb/debian/snowflake-client@2.5.1-1%2Bb13?arch=riscv64
 - pkg:deb/debian/snowflake-client@2.5.1-1%2Bb16?arch=amd64
 - pkg:deb/debian/snowflake-client@2.5.1-1%2Bb16?arch=arm64

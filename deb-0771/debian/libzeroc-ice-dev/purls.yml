@@ -26,3 +26,4 @@
 - pkg:deb/debian/libzeroc-ice-dev@3.7.8-2.1%2Bb1?arch=mipsel
 - pkg:deb/debian/libzeroc-ice-dev@3.7.8-2.1%2Bb1?arch=ppc64el
 - pkg:deb/debian/libzeroc-ice-dev@3.7.8-2.1%2Bb1?arch=s390x
+- pkg:deb/debian/libzeroc-ice-dev@3.8.3-3?arch=riscv64

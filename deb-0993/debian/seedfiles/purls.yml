@@ -6,3 +6,6 @@
 - pkg:deb/debian/seedfiles@1.7.2-3?arch=ppc64el
 - pkg:deb/debian/seedfiles@1.7.2-3?arch=riscv64
 - pkg:deb/debian/seedfiles@1.7.2-3?arch=s390x
+- pkg:deb/debian/seedfiles@1.7.2-3~bpo13%2B1?arch=arm64
+- pkg:deb/debian/seedfiles@1.7.2-3~bpo13%2B1?arch=armel
+- pkg:deb/debian/seedfiles@1.7.2-3~bpo13%2B1?arch=armhf
