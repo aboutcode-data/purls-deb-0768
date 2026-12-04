@@ -72,3 +72,4 @@
 - pkg:deb/debian/libcc1-0@16.2.0-5?arch=riscv64
 - pkg:deb/debian/libcc1-0@16.2.0-7?arch=arm64
 - pkg:deb/debian/libcc1-0@16.2.0-7?arch=loong64
+- pkg:deb/debian/libcc1-0@16.2.0-7?arch=ppc64el

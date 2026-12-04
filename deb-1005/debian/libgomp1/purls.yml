@@ -70,3 +70,6 @@
 - pkg:deb/debian/libgomp1@16.2.0-4?arch=riscv64
 - pkg:deb/debian/libgomp1@16.2.0-4?arch=s390x
 - pkg:deb/debian/libgomp1@16.2.0-5?arch=riscv64
+- pkg:deb/debian/libgomp1@16.2.0-7?arch=arm64
+- pkg:deb/debian/libgomp1@16.2.0-7?arch=loong64
+- pkg:deb/debian/libgomp1@16.2.0-7?arch=ppc64el

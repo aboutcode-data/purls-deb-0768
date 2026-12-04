@@ -21,3 +21,6 @@
 - pkg:deb/debian/libstdc%2B%2B-16-dev@16.2.0-4?arch=riscv64
 - pkg:deb/debian/libstdc%2B%2B-16-dev@16.2.0-4?arch=s390x
 - pkg:deb/debian/libstdc%2B%2B-16-dev@16.2.0-5?arch=riscv64
+- pkg:deb/debian/libstdc%2B%2B-16-dev@16.2.0-7?arch=arm64
+- pkg:deb/debian/libstdc%2B%2B-16-dev@16.2.0-7?arch=loong64
+- pkg:deb/debian/libstdc%2B%2B-16-dev@16.2.0-7?arch=ppc64el
