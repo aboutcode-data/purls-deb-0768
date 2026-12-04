@@ -6,3 +6,6 @@
 - pkg:deb/debian/libclamunrar12@1.3.1-1?arch=ppc64el
 - pkg:deb/debian/libclamunrar12@1.3.1-1?arch=riscv64
 - pkg:deb/debian/libclamunrar12@1.3.1-1?arch=s390x
+- pkg:deb/debian/libclamunrar12@1.4.7%2Bds-1?arch=arm64
+- pkg:deb/debian/libclamunrar12@1.4.7%2Bds-1?arch=armhf
+- pkg:deb/debian/libclamunrar12@1.4.7%2Bds-1?arch=loong64
