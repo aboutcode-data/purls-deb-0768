@@ -33,3 +33,5 @@
 - pkg:deb/debian/libga68-15-dev@15.3.0-5?arch=loong64
 - pkg:deb/debian/libga68-15-dev@15.3.0-5?arch=ppc64el
 - pkg:deb/debian/libga68-15-dev@15.3.0-5?arch=s390x
+- pkg:deb/debian/libga68-15-dev@15.3.0-8?arch=loong64
+- pkg:deb/debian/libga68-15-dev@15.3.0-8?arch=ppc64el
