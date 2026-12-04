@@ -1,5 +1,6 @@
 - pkg:deb/debian/opensmtpd-filter-senderscore@0.1.1-2%2Bb12?arch=riscv64
 - pkg:deb/debian/opensmtpd-filter-senderscore@0.1.1-2%2Bb13?arch=riscv64
+- pkg:deb/debian/opensmtpd-filter-senderscore@0.1.1-2%2Bb15?arch=riscv64
 - pkg:deb/debian/opensmtpd-filter-senderscore@0.1.1-2%2Bb19?arch=amd64
 - pkg:deb/debian/opensmtpd-filter-senderscore@0.1.1-2%2Bb19?arch=arm64
 - pkg:deb/debian/opensmtpd-filter-senderscore@0.1.1-2%2Bb19?arch=armel

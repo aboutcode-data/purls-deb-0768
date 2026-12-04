@@ -9,6 +9,7 @@
 - pkg:deb/debian/pup@0.4.0%2Bgit20190919.681d7bb-2%2Bb13?arch=riscv64
 - pkg:deb/debian/pup@0.4.0%2Bgit20190919.681d7bb-2%2Bb13?arch=s390x
 - pkg:deb/debian/pup@0.4.0%2Bgit20190919.681d7bb-2%2Bb14?arch=riscv64
+- pkg:deb/debian/pup@0.4.0%2Bgit20190919.681d7bb-2%2Bb16?arch=riscv64
 - pkg:deb/debian/pup@0.4.0%2Bgit20190919.681d7bb-2%2Bb25?arch=amd64
 - pkg:deb/debian/pup@0.4.0%2Bgit20190919.681d7bb-2%2Bb25?arch=arm64
 - pkg:deb/debian/pup@0.4.0%2Bgit20190919.681d7bb-2%2Bb25?arch=armel

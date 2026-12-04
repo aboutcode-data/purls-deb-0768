@@ -9,6 +9,7 @@
 - pkg:deb/debian/prometheus-mailexporter@1.0%2Bgit20190716.c60d197-1%2Bb12?arch=riscv64
 - pkg:deb/debian/prometheus-mailexporter@1.0%2Bgit20190716.c60d197-1%2Bb12?arch=s390x
 - pkg:deb/debian/prometheus-mailexporter@1.0%2Bgit20190716.c60d197-1%2Bb13?arch=riscv64
+- pkg:deb/debian/prometheus-mailexporter@1.0%2Bgit20190716.c60d197-1%2Bb15?arch=riscv64
 - pkg:deb/debian/prometheus-mailexporter@1.0%2Bgit20190716.c60d197-1%2Bb23?arch=amd64
 - pkg:deb/debian/prometheus-mailexporter@1.0%2Bgit20190716.c60d197-1%2Bb23?arch=arm64
 - pkg:deb/debian/prometheus-mailexporter@1.0%2Bgit20190716.c60d197-1%2Bb23?arch=armel

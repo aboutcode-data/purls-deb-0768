@@ -11,6 +11,7 @@
 - pkg:deb/debian/pk4@5%2Bb24?arch=mipsel
 - pkg:deb/debian/pk4@5%2Bb24?arch=ppc64el
 - pkg:deb/debian/pk4@5%2Bb24?arch=s390x
+- pkg:deb/debian/pk4@5%2Bnmu1%2Bb11?arch=riscv64
 - pkg:deb/debian/pk4@5%2Bnmu1%2Bb8?arch=amd64
 - pkg:deb/debian/pk4@5%2Bnmu1%2Bb8?arch=arm64
 - pkg:deb/debian/pk4@5%2Bnmu1%2Bb8?arch=armel

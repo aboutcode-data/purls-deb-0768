@@ -26,3 +26,4 @@
 - pkg:deb/debian/opensmtpd-filter-rspamd@0.1.8-1%2Bb11?arch=riscv64
 - pkg:deb/debian/opensmtpd-filter-rspamd@0.1.8-1%2Bb11?arch=s390x
 - pkg:deb/debian/opensmtpd-filter-rspamd@0.1.8-1%2Bb12?arch=riscv64
+- pkg:deb/debian/opensmtpd-filter-rspamd@0.1.8-1%2Bb14?arch=riscv64

@@ -3,3 +3,6 @@
 - pkg:deb/debian/openssh-client-gssapi@10.2p1-2~bpo13%2B1?arch=all
 - pkg:deb/debian/openssh-client-gssapi@10.2p1-3?arch=all
 - pkg:deb/debian/openssh-client-gssapi@10.2p1-5?arch=all
+- pkg:deb/debian/openssh-client-gssapi@10.6p2-1~bpo13%2B1?arch=arm64
+- pkg:deb/debian/openssh-client-gssapi@10.6p2-1~bpo13%2B1?arch=armel
+- pkg:deb/debian/openssh-client-gssapi@10.6p2-1~bpo13%2B1?arch=armhf
