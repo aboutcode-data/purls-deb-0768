@@ -22,3 +22,6 @@
 - pkg:deb/debian/remmina-plugin-python@1.4.40%2Bdfsg-2?arch=ppc64el
 - pkg:deb/debian/remmina-plugin-python@1.4.40%2Bdfsg-2?arch=riscv64
 - pkg:deb/debian/remmina-plugin-python@1.4.40%2Bdfsg-2?arch=s390x
+- pkg:deb/debian/remmina-plugin-python@1.4.44%2Bdfsg-1~bpo13%2B1?arch=arm64
+- pkg:deb/debian/remmina-plugin-python@1.4.44%2Bdfsg-1~bpo13%2B1?arch=armel
+- pkg:deb/debian/remmina-plugin-python@1.4.44%2Bdfsg-1~bpo13%2B1?arch=armhf

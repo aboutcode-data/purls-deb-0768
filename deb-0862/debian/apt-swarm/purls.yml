@@ -5,6 +5,7 @@
 - pkg:deb/debian/apt-swarm@0.5.1-5%2Bb1?arch=ppc64el
 - pkg:deb/debian/apt-swarm@0.5.1-5%2Bb1?arch=s390x
 - pkg:deb/debian/apt-swarm@0.5.1-5?arch=riscv64
+- pkg:deb/debian/apt-swarm@0.6.0-3%2Bb1?arch=riscv64
 - pkg:deb/debian/apt-swarm@0.6.0-3?arch=amd64
 - pkg:deb/debian/apt-swarm@0.6.0-3?arch=arm64
 - pkg:deb/debian/apt-swarm@0.6.0-3?arch=armhf
