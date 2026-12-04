@@ -21,3 +21,4 @@
 - pkg:deb/debian/libapache2-mod-tile@0.8.1-1%2Bb1?arch=ppc64el
 - pkg:deb/debian/libapache2-mod-tile@0.8.1-1%2Bb1?arch=riscv64
 - pkg:deb/debian/libapache2-mod-tile@0.8.1-1%2Bb1?arch=s390x
+- pkg:deb/debian/libapache2-mod-tile@0.9.1-1%2Bb1?arch=riscv64
