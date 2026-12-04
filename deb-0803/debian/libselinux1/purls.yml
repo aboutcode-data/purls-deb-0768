@@ -10,6 +10,11 @@
 - pkg:deb/debian/libselinux1@3.11-2.1%2Bb1?arch=ppc64el
 - pkg:deb/debian/libselinux1@3.11-2.1%2Bb1?arch=riscv64
 - pkg:deb/debian/libselinux1@3.11-2.1%2Bb1?arch=s390x
+- pkg:deb/debian/libselinux1@3.12-1?arch=amd64
+- pkg:deb/debian/libselinux1@3.12-1?arch=arm64
+- pkg:deb/debian/libselinux1@3.12-1?arch=i386
+- pkg:deb/debian/libselinux1@3.12-1?arch=loong64
+- pkg:deb/debian/libselinux1@3.12-1?arch=s390x
 - pkg:deb/debian/libselinux1@3.4-1%2Bb6?arch=amd64
 - pkg:deb/debian/libselinux1@3.4-1%2Bb6?arch=arm64
 - pkg:deb/debian/libselinux1@3.4-1%2Bb6?arch=armel
