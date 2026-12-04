@@ -42,3 +42,4 @@
 - pkg:deb/debian/libfcitx5config-dev@5.1.25-1?arch=loong64
 - pkg:deb/debian/libfcitx5config-dev@5.1.25-1?arch=ppc64el
 - pkg:deb/debian/libfcitx5config-dev@5.1.25-1?arch=s390x
+- pkg:deb/debian/libfcitx5config-dev@5.1.25-2?arch=riscv64
