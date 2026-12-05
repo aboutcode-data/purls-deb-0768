@@ -6,3 +6,5 @@
 - pkg:deb/debian/libvinylapi3@9.0.1-4.1?arch=ppc64el
 - pkg:deb/debian/libvinylapi3@9.0.1-4.1?arch=riscv64
 - pkg:deb/debian/libvinylapi3@9.0.1-4.1?arch=s390x
+- pkg:deb/debian/libvinylapi3@9.1.0-1?arch=amd64
+- pkg:deb/debian/libvinylapi3@9.1.0-1?arch=i386

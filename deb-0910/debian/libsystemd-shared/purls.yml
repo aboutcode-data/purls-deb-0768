@@ -56,3 +56,4 @@
 - pkg:deb/debian/libsystemd-shared@263~rc1-2?arch=loong64
 - pkg:deb/debian/libsystemd-shared@263~rc1-2?arch=ppc64el
 - pkg:deb/debian/libsystemd-shared@263~rc1-2?arch=s390x
+- pkg:deb/debian/libsystemd-shared@263~rc2-1?arch=riscv64
