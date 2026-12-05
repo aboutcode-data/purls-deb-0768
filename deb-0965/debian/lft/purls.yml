@@ -22,3 +22,6 @@
 - pkg:deb/debian/lft@3.93-1?arch=ppc64el
 - pkg:deb/debian/lft@3.93-1?arch=riscv64
 - pkg:deb/debian/lft@3.93-1?arch=s390x
+- pkg:deb/debian/lft@4.03-2?arch=amd64
+- pkg:deb/debian/lft@4.03-2?arch=ppc64el
+- pkg:deb/debian/lft@4.03-2?arch=s390x

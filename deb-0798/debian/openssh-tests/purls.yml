@@ -41,6 +41,7 @@
 - pkg:deb/debian/openssh-tests@10.6p2-1~bpo13%2B1?arch=arm64
 - pkg:deb/debian/openssh-tests@10.6p2-1~bpo13%2B1?arch=armel
 - pkg:deb/debian/openssh-tests@10.6p2-1~bpo13%2B1?arch=armhf
+- pkg:deb/debian/openssh-tests@10.6p2-1~bpo13%2B1?arch=s390x
 - pkg:deb/debian/openssh-tests@8.4p1-5%2Bdeb11u3?arch=amd64
 - pkg:deb/debian/openssh-tests@8.4p1-5%2Bdeb11u3?arch=arm64
 - pkg:deb/debian/openssh-tests@8.4p1-5%2Bdeb11u3?arch=armhf
