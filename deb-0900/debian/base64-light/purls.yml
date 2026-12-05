@@ -1,0 +1,2 @@
+- pkg:deb/debian/base64-light@0.1.6-1?arch=ppc64el
+- pkg:deb/debian/base64-light@0.1.6-1?arch=s390x
