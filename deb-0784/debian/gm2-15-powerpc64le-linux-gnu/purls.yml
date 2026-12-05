@@ -12,3 +12,4 @@
 - pkg:deb/debian/gm2-15-powerpc64le-linux-gnu@15.2.0-9?arch=ppc64el
 - pkg:deb/debian/gm2-15-powerpc64le-linux-gnu@15.3.0-5?arch=ppc64el
 - pkg:deb/debian/gm2-15-powerpc64le-linux-gnu@15.3.0-8?arch=ppc64el
+- pkg:deb/debian/gm2-15-powerpc64le-linux-gnu@15.3.0-8cross1?arch=s390x
