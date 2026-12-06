@@ -1,3 +1,4 @@
 - pkg:deb/debian/python-nvchecker-doc@2.16-1?arch=all
 - pkg:deb/debian/python-nvchecker-doc@2.19-1?arch=all
 - pkg:deb/debian/python-nvchecker-doc@2.22-2?arch=all
+- pkg:deb/debian/python-nvchecker-doc@2.22-4?arch=all
