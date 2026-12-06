@@ -6,4 +6,8 @@
 - pkg:deb/debian/libghc-network-control-dev@0.0.2-3?arch=ppc64el
 - pkg:deb/debian/libghc-network-control-dev@0.0.2-3?arch=riscv64
 - pkg:deb/debian/libghc-network-control-dev@0.0.2-3?arch=s390x
+- pkg:deb/debian/libghc-network-control-dev@0.1.7-1%2Bb3?arch=arm64
+- pkg:deb/debian/libghc-network-control-dev@0.1.7-1%2Bb3?arch=armhf
+- pkg:deb/debian/libghc-network-control-dev@0.1.7-1%2Bb3?arch=loong64
+- pkg:deb/debian/libghc-network-control-dev@0.1.7-1%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-network-control-dev@0.1.7-1?arch=loong64
