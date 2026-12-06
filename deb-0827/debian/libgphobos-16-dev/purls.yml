@@ -24,3 +24,4 @@
 - pkg:deb/debian/libgphobos-16-dev@16.2.0-7?arch=arm64
 - pkg:deb/debian/libgphobos-16-dev@16.2.0-7?arch=loong64
 - pkg:deb/debian/libgphobos-16-dev@16.2.0-7?arch=ppc64el
+- pkg:deb/debian/libgphobos-16-dev@16.2.0-8?arch=loong64

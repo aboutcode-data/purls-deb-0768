@@ -73,5 +73,6 @@
 - pkg:deb/debian/libgomp1@16.2.0-7?arch=arm64
 - pkg:deb/debian/libgomp1@16.2.0-7?arch=loong64
 - pkg:deb/debian/libgomp1@16.2.0-7?arch=ppc64el
+- pkg:deb/debian/libgomp1@16.2.0-8?arch=loong64
 - pkg:deb/debian/libgomp1@17-20261203-1?arch=loong64
 - pkg:deb/debian/libgomp1@17-20261203-1?arch=s390x
