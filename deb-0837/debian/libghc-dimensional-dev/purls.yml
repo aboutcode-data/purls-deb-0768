@@ -24,3 +24,4 @@
 - pkg:deb/debian/libghc-dimensional-dev@1.6.1-1%2Bb3?arch=i386
 - pkg:deb/debian/libghc-dimensional-dev@1.6.1-1%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-dimensional-dev@1.6.1-1?arch=loong64
+- pkg:deb/debian/libghc-dimensional-dev@1.6.2-1?arch=s390x

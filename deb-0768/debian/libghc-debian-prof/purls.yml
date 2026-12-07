@@ -26,3 +26,5 @@
 - pkg:deb/debian/libghc-debian-prof@4.1.2-1?arch=ppc64el
 - pkg:deb/debian/libghc-debian-prof@4.1.2-1?arch=riscv64
 - pkg:deb/debian/libghc-debian-prof@4.1.2-1?arch=s390x
+- pkg:deb/debian/libghc-debian-prof@4.1.2-2%2Bb2?arch=amd64
+- pkg:deb/debian/libghc-debian-prof@4.1.2-2%2Bb2?arch=i386

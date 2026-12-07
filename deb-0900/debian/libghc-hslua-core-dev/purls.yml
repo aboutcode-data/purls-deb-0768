@@ -16,3 +16,4 @@
 - pkg:deb/debian/libghc-hslua-core-dev@2.3.2-1?arch=riscv64
 - pkg:deb/debian/libghc-hslua-core-dev@2.3.2-1?arch=s390x
 - pkg:deb/debian/libghc-hslua-core-dev@2.3.2-2?arch=loong64
+- pkg:deb/debian/libghc-hslua-core-dev@2.3.2.1-1?arch=s390x
