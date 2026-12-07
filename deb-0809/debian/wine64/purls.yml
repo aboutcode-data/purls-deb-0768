@@ -4,6 +4,8 @@
 - pkg:deb/debian/wine64@10.0~repack-12?arch=arm64
 - pkg:deb/debian/wine64@10.0~repack-6?arch=amd64
 - pkg:deb/debian/wine64@10.0~repack-6?arch=arm64
+- pkg:deb/debian/wine64@11.0~repack-3?arch=amd64
+- pkg:deb/debian/wine64@11.0~repack-3?arch=arm64
 - pkg:deb/debian/wine64@11.23~repack-1?arch=amd64
 - pkg:deb/debian/wine64@5.0.3-3?arch=amd64
 - pkg:deb/debian/wine64@5.0.3-3?arch=arm64
