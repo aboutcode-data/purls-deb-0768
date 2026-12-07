@@ -1,2 +1,3 @@
 - pkg:deb/debian/linux-modules-armmp-lpae@7.3.1-1~exp1?arch=armhf
+- pkg:deb/debian/linux-modules-armmp-lpae@7.3.8-1?arch=armhf
 - pkg:deb/debian/linux-modules-armmp-lpae@7.3~rc7-1~exp1?arch=armhf

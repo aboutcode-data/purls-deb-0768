@@ -5,3 +5,4 @@
 - pkg:deb/debian/libmime-tools-perl@5.519-1?arch=all
 - pkg:deb/debian/libmime-tools-perl@5.520-1?arch=all
 - pkg:deb/debian/libmime-tools-perl@5.522-1?arch=all
+- pkg:deb/debian/libmime-tools-perl@5.523-1?arch=all
