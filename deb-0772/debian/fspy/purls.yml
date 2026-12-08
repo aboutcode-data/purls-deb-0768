@@ -24,3 +24,4 @@
 - pkg:deb/debian/fspy@0.2.1-1?arch=ppc64el
 - pkg:deb/debian/fspy@0.2.1-1?arch=riscv64
 - pkg:deb/debian/fspy@0.2.1-1?arch=s390x
+- pkg:deb/debian/fspy@0.2.2-1?arch=riscv64
