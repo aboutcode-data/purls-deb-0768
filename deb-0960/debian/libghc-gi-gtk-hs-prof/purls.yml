@@ -12,6 +12,8 @@
 - pkg:deb/debian/libghc-gi-gtk-hs-prof@0.3.16-2%2Bb2?arch=riscv64
 - pkg:deb/debian/libghc-gi-gtk-hs-prof@0.3.16-2%2Bb2?arch=s390x
 - pkg:deb/debian/libghc-gi-gtk-hs-prof@0.3.16-2%2Bb3?arch=i386
+- pkg:deb/debian/libghc-gi-gtk-hs-prof@0.3.18-1%2Bb2?arch=arm64
+- pkg:deb/debian/libghc-gi-gtk-hs-prof@0.3.18-1%2Bb3?arch=amd64
 - pkg:deb/debian/libghc-gi-gtk-hs-prof@0.3.18-1?arch=amd64
 - pkg:deb/debian/libghc-gi-gtk-hs-prof@0.3.18-1?arch=arm64
 - pkg:deb/debian/libghc-gi-gtk-hs-prof@0.3.18-1?arch=armhf

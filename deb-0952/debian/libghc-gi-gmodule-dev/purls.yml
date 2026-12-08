@@ -15,6 +15,8 @@
 - pkg:deb/debian/libghc-gi-gmodule-dev@2.0.6-1%2Bb2?arch=armel
 - pkg:deb/debian/libghc-gi-gmodule-dev@2.0.6-1%2Bb2?arch=armhf
 - pkg:deb/debian/libghc-gi-gmodule-dev@2.0.6-1%2Bb3?arch=i386
+- pkg:deb/debian/libghc-gi-gmodule-dev@2.0.6-2%2Bb2?arch=arm64
+- pkg:deb/debian/libghc-gi-gmodule-dev@2.0.6-2%2Bb3?arch=amd64
 - pkg:deb/debian/libghc-gi-gmodule-dev@2.0.6-2?arch=amd64
 - pkg:deb/debian/libghc-gi-gmodule-dev@2.0.6-2?arch=arm64
 - pkg:deb/debian/libghc-gi-gmodule-dev@2.0.6-2?arch=armhf

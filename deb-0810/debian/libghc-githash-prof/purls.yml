@@ -19,4 +19,9 @@
 - pkg:deb/debian/libghc-githash-prof@0.1.7.0-2?arch=ppc64el
 - pkg:deb/debian/libghc-githash-prof@0.1.7.0-2?arch=riscv64
 - pkg:deb/debian/libghc-githash-prof@0.1.7.0-2?arch=s390x
+- pkg:deb/debian/libghc-githash-prof@0.1.7.0-3%2Bb3?arch=amd64
+- pkg:deb/debian/libghc-githash-prof@0.1.7.0-3%2Bb3?arch=arm64
+- pkg:deb/debian/libghc-githash-prof@0.1.7.0-3%2Bb3?arch=armhf
+- pkg:deb/debian/libghc-githash-prof@0.1.7.0-3%2Bb3?arch=i386
+- pkg:deb/debian/libghc-githash-prof@0.1.7.0-3%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-githash-prof@0.1.7.0-3?arch=loong64
