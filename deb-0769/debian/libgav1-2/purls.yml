@@ -1,0 +1,6 @@
+- pkg:deb/debian/libgav1-2@0.20.0-2%2Bb3?arch=amd64
+- pkg:deb/debian/libgav1-2@0.20.0-2%2Bb3?arch=arm64
+- pkg:deb/debian/libgav1-2@0.20.0-2%2Bb3?arch=armhf
+- pkg:deb/debian/libgav1-2@0.20.0-2%2Bb3?arch=i386
+- pkg:deb/debian/libgav1-2@0.20.0-2%2Bb3?arch=loong64
+- pkg:deb/debian/libgav1-2@0.20.0-2%2Bb3?arch=ppc64el

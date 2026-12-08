@@ -20,3 +20,4 @@
 - pkg:deb/debian/libevent-perl@1.28-2?arch=mipsel
 - pkg:deb/debian/libevent-perl@1.28-2?arch=ppc64el
 - pkg:deb/debian/libevent-perl@1.28-2?arch=s390x
+- pkg:deb/debian/libevent-perl@1.29-1?arch=riscv64
