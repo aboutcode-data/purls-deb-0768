@@ -1,2 +1,6 @@
 - pkg:deb/debian/gcc-17-loongarch64-linux-gnu@17-20261203-1?arch=loong64
 - pkg:deb/debian/gcc-17-loongarch64-linux-gnu@17-20261203-1cross0?arch=arm64
+- pkg:deb/debian/gcc-17-loongarch64-linux-gnu@17-20261206-1cross2?arch=amd64
+- pkg:deb/debian/gcc-17-loongarch64-linux-gnu@17-20261206-1cross2?arch=arm64
+- pkg:deb/debian/gcc-17-loongarch64-linux-gnu@17-20261206-1cross2?arch=i386
+- pkg:deb/debian/gcc-17-loongarch64-linux-gnu@17-20261206-1cross2?arch=ppc64el
