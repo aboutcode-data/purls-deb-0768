@@ -17,3 +17,4 @@
 - pkg:deb/debian/pound@4.17-1?arch=ppc64el
 - pkg:deb/debian/pound@4.17-1?arch=riscv64
 - pkg:deb/debian/pound@4.17-1?arch=s390x
+- pkg:deb/debian/pound@4.24-3?arch=riscv64
