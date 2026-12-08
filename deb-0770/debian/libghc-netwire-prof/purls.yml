@@ -22,8 +22,11 @@
 - pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb3?arch=ppc64el
+- pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb4?arch=amd64
 - pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb4?arch=arm64
 - pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb4?arch=i386
 - pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb4?arch=ppc64el
+- pkg:deb/debian/libghc-netwire-prof@5.0.3-7%2Bb4?arch=s390x
 - pkg:deb/debian/libghc-netwire-prof@5.0.3-7?arch=loong64
