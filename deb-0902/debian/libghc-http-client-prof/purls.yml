@@ -21,4 +21,7 @@
 - pkg:deb/debian/libghc-http-client-prof@0.7.17-2%2Bb2?arch=i386
 - pkg:deb/debian/libghc-http-client-prof@0.7.19-1%2Bb4?arch=amd64
 - pkg:deb/debian/libghc-http-client-prof@0.7.19-1%2Bb4?arch=arm64
+- pkg:deb/debian/libghc-http-client-prof@0.7.19-1%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-http-client-prof@0.7.19-1%2Bb4?arch=i386
+- pkg:deb/debian/libghc-http-client-prof@0.7.19-1%2Bb4?arch=s390x
 - pkg:deb/debian/libghc-http-client-prof@0.7.19-1?arch=loong64

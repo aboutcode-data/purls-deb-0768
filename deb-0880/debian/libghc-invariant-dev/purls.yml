@@ -22,3 +22,6 @@
 - pkg:deb/debian/libghc-invariant-dev@0.6.4-1%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-invariant-dev@0.6.4-1%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-invariant-dev@0.6.4-1?arch=loong64
+- pkg:deb/debian/libghc-invariant-dev@0.6.5-1?arch=amd64
+- pkg:deb/debian/libghc-invariant-dev@0.6.5-1?arch=arm64
+- pkg:deb/debian/libghc-invariant-dev@0.6.5-1?arch=armhf
