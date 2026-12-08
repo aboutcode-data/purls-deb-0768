@@ -3,3 +3,4 @@
 - pkg:deb/debian/vim-runtime@9.1.1230-2?arch=all
 - pkg:deb/debian/vim-runtime@9.1.1882-1?arch=all
 - pkg:deb/debian/vim-runtime@9.1.2141-1?arch=all
+- pkg:deb/debian/vim-runtime@9.2.1479-1?arch=all
