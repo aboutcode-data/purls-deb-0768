@@ -76,3 +76,5 @@
 - pkg:deb/debian/libwbclient0@4.25.2%2Bdfsg-1?arch=ppc64el
 - pkg:deb/debian/libwbclient0@4.25.2%2Bdfsg-1?arch=riscv64
 - pkg:deb/debian/libwbclient0@4.25.2%2Bdfsg-1?arch=s390x
+- pkg:deb/debian/libwbclient0@4.25.2%2Bdfsg-1~bpo13%2B1?arch=amd64
+- pkg:deb/debian/libwbclient0@4.25.2%2Bdfsg-1~bpo13%2B1?arch=arm64
