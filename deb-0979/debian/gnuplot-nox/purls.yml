@@ -26,5 +26,6 @@
 - pkg:deb/debian/gnuplot-nox@6.0.3%2Bdfsg1-1?arch=ppc64el
 - pkg:deb/debian/gnuplot-nox@6.0.3%2Bdfsg1-1?arch=riscv64
 - pkg:deb/debian/gnuplot-nox@6.0.3%2Bdfsg1-1?arch=s390x
+- pkg:deb/debian/gnuplot-nox@6.0.6%2Bdfsg1-1.1?arch=riscv64
 - pkg:deb/debian/gnuplot-nox@6.0.6%2Bdfsg1-1?arch=i386
 - pkg:deb/debian/gnuplot-nox@6.0.6%2Bdfsg1-1?arch=ppc64el

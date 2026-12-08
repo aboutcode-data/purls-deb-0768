@@ -26,3 +26,8 @@
 - pkg:deb/debian/goxkcdpwgen@0.0~git20181107.de898c7-3%2Bb2?arch=ppc64el
 - pkg:deb/debian/goxkcdpwgen@0.0~git20181107.de898c7-3%2Bb2?arch=s390x
 - pkg:deb/debian/goxkcdpwgen@0.0~git20181107.de898c7-3%2Bb3?arch=amd64
+- pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=amd64
+- pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=arm64
+- pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=armhf
+- pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=i386
+- pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=loong64
