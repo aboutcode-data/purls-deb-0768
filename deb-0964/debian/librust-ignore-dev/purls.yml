@@ -34,3 +34,4 @@
 - pkg:deb/debian/librust-ignore-dev@0.4.33-1?arch=ppc64el
 - pkg:deb/debian/librust-ignore-dev@0.4.33-1?arch=riscv64
 - pkg:deb/debian/librust-ignore-dev@0.4.33-1?arch=s390x
+- pkg:deb/debian/librust-ignore-dev@0.4.35-1?arch=riscv64
