@@ -2,6 +2,11 @@
 - pkg:deb/debian/semodule-utils@3.1-1?arch=arm64
 - pkg:deb/debian/semodule-utils@3.1-1?arch=armhf
 - pkg:deb/debian/semodule-utils@3.1-1?arch=i386
+- pkg:deb/debian/semodule-utils@3.12-2?arch=amd64
+- pkg:deb/debian/semodule-utils@3.12-2?arch=arm64
+- pkg:deb/debian/semodule-utils@3.12-2?arch=i386
+- pkg:deb/debian/semodule-utils@3.12-2?arch=loong64
+- pkg:deb/debian/semodule-utils@3.12-2?arch=s390x
 - pkg:deb/debian/semodule-utils@3.4-1?arch=amd64
 - pkg:deb/debian/semodule-utils@3.4-1?arch=arm64
 - pkg:deb/debian/semodule-utils@3.4-1?arch=armel

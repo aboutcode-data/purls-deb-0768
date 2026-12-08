@@ -19,3 +19,4 @@
 - pkg:deb/debian/testdisk@7.2-0.1?arch=ppc64el
 - pkg:deb/debian/testdisk@7.2-0.1?arch=riscv64
 - pkg:deb/debian/testdisk@7.2-0.1?arch=s390x
+- pkg:deb/debian/testdisk@7.2-2%2Bb2?arch=riscv64
