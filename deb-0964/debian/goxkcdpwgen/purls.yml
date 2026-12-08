@@ -31,3 +31,5 @@
 - pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=armhf
 - pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=i386
 - pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=loong64
+- pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=ppc64el
+- pkg:deb/debian/goxkcdpwgen@0.0~git20231122.e51aa57-5?arch=s390x
