@@ -19,4 +19,7 @@
 - pkg:deb/debian/libghc-streaming-commons-dev@0.2.2.6-2?arch=ppc64el
 - pkg:deb/debian/libghc-streaming-commons-dev@0.2.2.6-2?arch=riscv64
 - pkg:deb/debian/libghc-streaming-commons-dev@0.2.2.6-2?arch=s390x
+- pkg:deb/debian/libghc-streaming-commons-dev@0.2.3.1-1%2Bb4?arch=arm64
+- pkg:deb/debian/libghc-streaming-commons-dev@0.2.3.1-1%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-streaming-commons-dev@0.2.3.1-1%2Bb4?arch=s390x
 - pkg:deb/debian/libghc-streaming-commons-dev@0.2.3.1-1?arch=loong64
