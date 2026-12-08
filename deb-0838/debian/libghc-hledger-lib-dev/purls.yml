@@ -33,3 +33,4 @@
 - pkg:deb/debian/libghc-hledger-lib-dev@1.50.3-2?arch=ppc64el
 - pkg:deb/debian/libghc-hledger-lib-dev@1.50.3-2?arch=riscv64
 - pkg:deb/debian/libghc-hledger-lib-dev@1.50.3-2?arch=s390x
+- pkg:deb/debian/libghc-hledger-lib-dev@1.52.1-1%2Bb2?arch=armhf
