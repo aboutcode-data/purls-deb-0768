@@ -25,4 +25,5 @@
 - pkg:deb/debian/libghc-split-prof@0.2.5.1-1?arch=i386
 - pkg:deb/debian/libghc-split-prof@0.2.5.1-1?arch=loong64
 - pkg:deb/debian/libghc-split-prof@0.2.5.1-1?arch=ppc64el
+- pkg:deb/debian/libghc-split-prof@0.2.5.1-1?arch=riscv64
 - pkg:deb/debian/libghc-split-prof@0.2.5.1-1?arch=s390x
