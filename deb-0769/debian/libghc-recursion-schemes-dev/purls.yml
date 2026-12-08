@@ -22,4 +22,9 @@
 - pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2%2Bb3?arch=i386
+- pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2%2Bb4?arch=amd64
+- pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2%2Bb4?arch=arm64
+- pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2%2Bb4?arch=armhf
+- pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2%2Bb4?arch=i386
+- pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2%2Bb4?arch=s390x
 - pkg:deb/debian/libghc-recursion-schemes-dev@5.2.3-2?arch=loong64
