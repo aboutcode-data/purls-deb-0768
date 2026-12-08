@@ -34,6 +34,7 @@
 - pkg:deb/debian/libgdal-dev@3.13.3%2Bdfsg-2%2Bb4?arch=i386
 - pkg:deb/debian/libgdal-dev@3.13.3%2Bdfsg-2%2Bb4?arch=loong64
 - pkg:deb/debian/libgdal-dev@3.13.3%2Bdfsg-2%2Bb4?arch=ppc64el
+- pkg:deb/debian/libgdal-dev@3.13.3%2Bdfsg-2%2Bb4?arch=riscv64
 - pkg:deb/debian/libgdal-dev@3.13.3%2Bdfsg-2%2Bb4?arch=s390x
 - pkg:deb/debian/libgdal-dev@3.2.2%2Bdfsg-2%2Bdeb11u2?arch=amd64
 - pkg:deb/debian/libgdal-dev@3.2.2%2Bdfsg-2%2Bdeb11u2?arch=arm64
