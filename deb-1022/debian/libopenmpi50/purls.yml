@@ -3,3 +3,6 @@
 - pkg:deb/debian/libopenmpi50@6.0.0~rc2-4?arch=loong64
 - pkg:deb/debian/libopenmpi50@6.0.0~rc2-4?arch=ppc64el
 - pkg:deb/debian/libopenmpi50@6.0.0~rc2-4?arch=s390x
+- pkg:deb/debian/libopenmpi50@6.0.0~rc4-1?arch=amd64
+- pkg:deb/debian/libopenmpi50@6.0.0~rc4-1?arch=arm64
+- pkg:deb/debian/libopenmpi50@6.0.0~rc4-1?arch=ppc64el

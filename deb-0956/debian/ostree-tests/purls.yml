@@ -42,3 +42,4 @@
 - pkg:deb/debian/ostree-tests@2026.6-1?arch=ppc64el
 - pkg:deb/debian/ostree-tests@2026.6-1?arch=riscv64
 - pkg:deb/debian/ostree-tests@2026.6-1?arch=s390x
+- pkg:deb/debian/ostree-tests@2026.7-1?arch=riscv64
