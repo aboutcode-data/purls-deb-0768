@@ -30,3 +30,4 @@
 - pkg:deb/debian/rime-data-terra-pinyin@0.0~git20251206.fa30016-1?arch=ppc64el
 - pkg:deb/debian/rime-data-terra-pinyin@0.0~git20251206.fa30016-1?arch=riscv64
 - pkg:deb/debian/rime-data-terra-pinyin@0.0~git20251206.fa30016-1?arch=s390x
+- pkg:deb/debian/rime-data-terra-pinyin@0.0~git20260918.723e51b-3?arch=riscv64

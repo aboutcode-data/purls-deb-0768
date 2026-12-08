@@ -22,3 +22,4 @@
 - pkg:deb/debian/rime-data-stroke@0.0~git20250923.3a4b0f4-1?arch=ppc64el
 - pkg:deb/debian/rime-data-stroke@0.0~git20250923.3a4b0f4-1?arch=riscv64
 - pkg:deb/debian/rime-data-stroke@0.0~git20250923.3a4b0f4-1?arch=s390x
+- pkg:deb/debian/rime-data-stroke@0.0~git20260826.1e8fff9-4?arch=riscv64

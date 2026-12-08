@@ -21,3 +21,10 @@
 - pkg:deb/debian/libreadline8t64@8.3-4?arch=ppc64el
 - pkg:deb/debian/libreadline8t64@8.3-4?arch=riscv64
 - pkg:deb/debian/libreadline8t64@8.3-4?arch=s390x
+- pkg:deb/debian/libreadline8t64@8.3-5?arch=amd64
+- pkg:deb/debian/libreadline8t64@8.3-5?arch=arm64
+- pkg:deb/debian/libreadline8t64@8.3-5?arch=armhf
+- pkg:deb/debian/libreadline8t64@8.3-5?arch=i386
+- pkg:deb/debian/libreadline8t64@8.3-5?arch=loong64
+- pkg:deb/debian/libreadline8t64@8.3-5?arch=ppc64el
+- pkg:deb/debian/libreadline8t64@8.3-5?arch=s390x
