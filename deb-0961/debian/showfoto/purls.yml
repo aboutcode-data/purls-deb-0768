@@ -21,3 +21,5 @@
 - pkg:deb/debian/showfoto@8.8.0-1?arch=i386
 - pkg:deb/debian/showfoto@9.1.0-1%2Bb4?arch=amd64
 - pkg:deb/debian/showfoto@9.1.0-1%2Bb4?arch=i386
+- pkg:deb/debian/showfoto@9.2.0-1?arch=amd64
+- pkg:deb/debian/showfoto@9.2.0-1?arch=arm64

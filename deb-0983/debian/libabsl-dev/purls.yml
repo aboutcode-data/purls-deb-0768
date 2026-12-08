@@ -27,6 +27,7 @@
 - pkg:deb/debian/libabsl-dev@20260107.0-3?arch=ppc64el
 - pkg:deb/debian/libabsl-dev@20260107.0-3?arch=riscv64
 - pkg:deb/debian/libabsl-dev@20260107.0-3?arch=s390x
+- pkg:deb/debian/libabsl-dev@20260817.0-1?arch=riscv64
 - pkg:deb/debian/libabsl-dev@20260817.0-1~exp3?arch=amd64
 - pkg:deb/debian/libabsl-dev@20260817.0-1~exp3?arch=arm64
 - pkg:deb/debian/libabsl-dev@20260817.0-1~exp3?arch=armhf
