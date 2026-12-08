@@ -1,0 +1,2 @@
+- pkg:deb/debian/libhipblas3-tests@7.2.4-1?arch=amd64
+- pkg:deb/debian/libhipblas3-tests@7.2.4-1?arch=arm64
