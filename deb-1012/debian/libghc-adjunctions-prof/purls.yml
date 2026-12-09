@@ -22,3 +22,5 @@
 - pkg:deb/debian/libghc-adjunctions-prof@4.4.3-1%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-adjunctions-prof@4.4.3-1%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-adjunctions-prof@4.4.3-1?arch=loong64
+- pkg:deb/debian/libghc-adjunctions-prof@4.4.4-1?arch=arm64
+- pkg:deb/debian/libghc-adjunctions-prof@4.4.4-1?arch=armhf
