@@ -3,3 +3,6 @@
 - pkg:deb/debian/libzfs7linux@2.4.0-1~bpo13%2B1?arch=s390x
 - pkg:deb/debian/libzfs7linux@2.4.5-1?arch=arm64
 - pkg:deb/debian/libzfs7linux@2.4.5-1?arch=armhf
+- pkg:deb/debian/libzfs7linux@2.4.5-1~bpo13%2B1?arch=amd64
+- pkg:deb/debian/libzfs7linux@2.4.5-1~bpo13%2B1?arch=i386
+- pkg:deb/debian/libzfs7linux@2.4.5-1~bpo13%2B1?arch=ppc64el
