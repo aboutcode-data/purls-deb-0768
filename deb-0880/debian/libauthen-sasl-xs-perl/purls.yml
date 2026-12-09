@@ -20,3 +20,5 @@
 - pkg:deb/debian/libauthen-sasl-xs-perl@1.02-1?arch=loong64
 - pkg:deb/debian/libauthen-sasl-xs-perl@1.02-1?arch=ppc64el
 - pkg:deb/debian/libauthen-sasl-xs-perl@1.02-1?arch=s390x
+- pkg:deb/debian/libauthen-sasl-xs-perl@1.02-2?arch=arm64
+- pkg:deb/debian/libauthen-sasl-xs-perl@1.02-2?arch=armhf
