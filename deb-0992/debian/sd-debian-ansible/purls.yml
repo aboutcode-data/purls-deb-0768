@@ -1,1 +1,2 @@
 - pkg:deb/debian/sd-debian-ansible@0.2.1-1?arch=all
+- pkg:deb/debian/sd-debian-ansible@0.4.2-1?arch=all

@@ -27,3 +27,6 @@
 - pkg:deb/debian/kde-config-sddm@6.5.3-1?arch=riscv64
 - pkg:deb/debian/kde-config-sddm@6.5.3-1?arch=s390x
 - pkg:deb/debian/kde-config-sddm@6.7.4-2?arch=riscv64
+- pkg:deb/debian/kde-config-sddm@6.8.3-1?arch=amd64
+- pkg:deb/debian/kde-config-sddm@6.8.3-1?arch=i386
+- pkg:deb/debian/kde-config-sddm@6.8.3-1?arch=ppc64el

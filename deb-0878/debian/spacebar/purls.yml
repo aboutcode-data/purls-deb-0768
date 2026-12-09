@@ -22,3 +22,6 @@
 - pkg:deb/debian/spacebar@6.5.3-1?arch=ppc64el
 - pkg:deb/debian/spacebar@6.5.3-1?arch=riscv64
 - pkg:deb/debian/spacebar@6.5.3-1?arch=s390x
+- pkg:deb/debian/spacebar@6.8.3-1?arch=amd64
+- pkg:deb/debian/spacebar@6.8.3-1?arch=i386
+- pkg:deb/debian/spacebar@6.8.3-1?arch=ppc64el
