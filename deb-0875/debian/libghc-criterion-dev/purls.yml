@@ -19,6 +19,7 @@
 - pkg:deb/debian/libghc-criterion-dev@1.6.3.0-1%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-criterion-dev@1.6.3.0-1%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-criterion-dev@1.6.3.0-1%2Bb3?arch=i386
+- pkg:deb/debian/libghc-criterion-dev@1.6.4.0-1%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-criterion-dev@1.6.4.0-1?arch=amd64
 - pkg:deb/debian/libghc-criterion-dev@1.6.4.0-1?arch=arm64
 - pkg:deb/debian/libghc-criterion-dev@1.6.4.0-1?arch=armhf
