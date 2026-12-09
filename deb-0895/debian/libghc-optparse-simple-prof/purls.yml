@@ -23,5 +23,6 @@
 - pkg:deb/debian/libghc-optparse-simple-prof@0.1.1.4-4%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-optparse-simple-prof@0.1.1.4-4%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-optparse-simple-prof@0.1.1.4-4%2Bb3?arch=i386
+- pkg:deb/debian/libghc-optparse-simple-prof@0.1.1.4-4%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-optparse-simple-prof@0.1.1.4-4%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-optparse-simple-prof@0.1.1.4-4?arch=loong64
