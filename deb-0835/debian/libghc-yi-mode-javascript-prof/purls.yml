@@ -21,5 +21,6 @@
 - pkg:deb/debian/libghc-yi-mode-javascript-prof@0.19.1-1?arch=s390x
 - pkg:deb/debian/libghc-yi-mode-javascript-prof@0.19.1-2%2Bb3?arch=amd64
 - pkg:deb/debian/libghc-yi-mode-javascript-prof@0.19.1-2%2Bb3?arch=i386
+- pkg:deb/debian/libghc-yi-mode-javascript-prof@0.19.1-2%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-yi-mode-javascript-prof@0.19.1-2%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-yi-mode-javascript-prof@0.19.1-2?arch=loong64
