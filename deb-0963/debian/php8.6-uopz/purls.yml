@@ -1,0 +1,7 @@
+- pkg:deb/debian/php8.6-uopz@7.1.1%2B%2B-9?arch=amd64
+- pkg:deb/debian/php8.6-uopz@7.1.1%2B%2B-9?arch=arm64
+- pkg:deb/debian/php8.6-uopz@7.1.1%2B%2B-9?arch=armhf
+- pkg:deb/debian/php8.6-uopz@7.1.1%2B%2B-9?arch=i386
+- pkg:deb/debian/php8.6-uopz@7.1.1%2B%2B-9?arch=loong64
+- pkg:deb/debian/php8.6-uopz@7.1.1%2B%2B-9?arch=ppc64el
+- pkg:deb/debian/php8.6-uopz@7.1.1%2B%2B-9?arch=s390x

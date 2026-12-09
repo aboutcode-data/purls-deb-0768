@@ -3,6 +3,7 @@
 - pkg:deb/debian/php-uopz@6.1.2-4?arch=armhf
 - pkg:deb/debian/php-uopz@6.1.2-4?arch=i386
 - pkg:deb/debian/php-uopz@7.1.1%2B%2B-4?arch=all
+- pkg:deb/debian/php-uopz@7.1.1%2B%2B-9?arch=all
 - pkg:deb/debian/php-uopz@7.1.1%2B6.1.2-7?arch=amd64
 - pkg:deb/debian/php-uopz@7.1.1%2B6.1.2-7?arch=arm64
 - pkg:deb/debian/php-uopz@7.1.1%2B6.1.2-7?arch=armel
