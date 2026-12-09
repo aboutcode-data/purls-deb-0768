@@ -9,3 +9,5 @@
 - pkg:deb/debian/libpython3.15@3.15.2-1?arch=riscv64
 - pkg:deb/debian/libpython3.15@3.15.2-1?arch=s390x
 - pkg:deb/debian/libpython3.15@3.15.3-1?arch=amd64
+- pkg:deb/debian/libpython3.15@3.15.3-1?arch=i386
+- pkg:deb/debian/libpython3.15@3.15.3-1?arch=s390x

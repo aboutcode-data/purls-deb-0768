@@ -23,3 +23,7 @@
 - pkg:deb/debian/qlogo@1.01-3?arch=arm64
 - pkg:deb/debian/qlogo@1.01-3?arch=armhf
 - pkg:deb/debian/qlogo@1.01-3?arch=loong64
+- pkg:deb/debian/qlogo@1.02-2?arch=amd64
+- pkg:deb/debian/qlogo@1.02-2?arch=arm64
+- pkg:deb/debian/qlogo@1.02-2?arch=armhf
+- pkg:deb/debian/qlogo@1.02-2?arch=loong64
