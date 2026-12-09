@@ -1,2 +1,4 @@
 - pkg:deb/debian/php-excimer-all-dev@1.2.3-1?arch=all
 - pkg:deb/debian/php-excimer-all-dev@1.2.5-1?arch=all
+- pkg:deb/debian/php-excimer-all-dev@1.2.6-5?arch=all
+- pkg:deb/debian/php-excimer-all-dev@1.2.8-1?arch=all
