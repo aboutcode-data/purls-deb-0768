@@ -1,2 +1,3 @@
 - pkg:deb/debian/php-smbclient@1.1.2-3?arch=all
 - pkg:deb/debian/php-smbclient@1.1.2-6?arch=all
+- pkg:deb/debian/php-smbclient@1.1.2-9?arch=all
