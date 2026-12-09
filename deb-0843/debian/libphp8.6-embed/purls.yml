@@ -1,0 +1,3 @@
+- pkg:deb/debian/libphp8.6-embed@8.6.0-5?arch=i386
+- pkg:deb/debian/libphp8.6-embed@8.6.0-5?arch=loong64
+- pkg:deb/debian/libphp8.6-embed@8.6.0-5?arch=s390x
