@@ -1,0 +1,7 @@
+- pkg:deb/debian/php8.6-libvirt-php@0.5.8-17?arch=amd64
+- pkg:deb/debian/php8.6-libvirt-php@0.5.8-17?arch=arm64
+- pkg:deb/debian/php8.6-libvirt-php@0.5.8-17?arch=armhf
+- pkg:deb/debian/php8.6-libvirt-php@0.5.8-17?arch=i386
+- pkg:deb/debian/php8.6-libvirt-php@0.5.8-17?arch=loong64
+- pkg:deb/debian/php8.6-libvirt-php@0.5.8-17?arch=ppc64el
+- pkg:deb/debian/php8.6-libvirt-php@0.5.8-17?arch=s390x
