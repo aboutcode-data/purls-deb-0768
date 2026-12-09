@@ -24,4 +24,5 @@
 - pkg:deb/debian/libghc-th-utilities-prof@0.2.5.2-1%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-th-utilities-prof@0.2.5.2-1%2Bb3?arch=i386
 - pkg:deb/debian/libghc-th-utilities-prof@0.2.5.2-1%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-th-utilities-prof@0.2.5.2-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-th-utilities-prof@0.2.5.2-1?arch=loong64

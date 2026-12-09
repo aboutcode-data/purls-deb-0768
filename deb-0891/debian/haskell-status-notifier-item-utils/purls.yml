@@ -12,6 +12,7 @@
 - pkg:deb/debian/haskell-status-notifier-item-utils@0.3.1.0-3%2Bb2?arch=ppc64el
 - pkg:deb/debian/haskell-status-notifier-item-utils@0.3.1.0-3%2Bb2?arch=riscv64
 - pkg:deb/debian/haskell-status-notifier-item-utils@0.3.1.0-3%2Bb2?arch=s390x
+- pkg:deb/debian/haskell-status-notifier-item-utils@0.3.1.0-4%2Bb3?arch=amd64
 - pkg:deb/debian/haskell-status-notifier-item-utils@0.3.1.0-4?arch=amd64
 - pkg:deb/debian/haskell-status-notifier-item-utils@0.3.1.0-4?arch=arm64
 - pkg:deb/debian/haskell-status-notifier-item-utils@0.3.1.0-4?arch=ppc64el
