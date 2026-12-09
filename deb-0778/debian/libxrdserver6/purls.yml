@@ -6,3 +6,5 @@
 - pkg:deb/debian/libxrdserver6@6.2.1-1?arch=loong64
 - pkg:deb/debian/libxrdserver6@6.2.1-1?arch=ppc64el
 - pkg:deb/debian/libxrdserver6@6.2.1-1?arch=s390x
+- pkg:deb/debian/libxrdserver6@6.2.2-1?arch=amd64
+- pkg:deb/debian/libxrdserver6@6.2.2-1?arch=i386
