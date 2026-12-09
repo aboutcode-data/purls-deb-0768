@@ -39,3 +39,4 @@
 - pkg:deb/debian/fastnetmon@1.2.8-1~bpo12%2B1?arch=mips64el
 - pkg:deb/debian/fastnetmon@1.2.8-1~bpo12%2B1?arch=ppc64el
 - pkg:deb/debian/fastnetmon@1.2.8-1~bpo12%2B1?arch=s390x
+- pkg:deb/debian/fastnetmon@1.2.9-1%2Bb4?arch=loong64

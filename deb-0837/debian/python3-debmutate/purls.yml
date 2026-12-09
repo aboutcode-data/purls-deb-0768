@@ -2,3 +2,4 @@
 - pkg:deb/debian/python3-debmutate@0.65?arch=all
 - pkg:deb/debian/python3-debmutate@0.73?arch=all
 - pkg:deb/debian/python3-debmutate@0.78?arch=all
+- pkg:deb/debian/python3-debmutate@0.84?arch=all

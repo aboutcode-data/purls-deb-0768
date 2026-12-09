@@ -6,3 +6,4 @@
 - pkg:deb/debian/firefox-l10n-id@158.0.1-1?arch=all
 - pkg:deb/debian/firefox-l10n-id@159.0-1?arch=all
 - pkg:deb/debian/firefox-l10n-id@159.0.1-1?arch=all
+- pkg:deb/debian/firefox-l10n-id@162.0-1?arch=all
