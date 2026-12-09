@@ -14,3 +14,6 @@
 - pkg:deb/debian/chawan@0.5.4-1?arch=ppc64el
 - pkg:deb/debian/chawan@0.5.4-1?arch=riscv64
 - pkg:deb/debian/chawan@0.5.4-1?arch=s390x
+- pkg:deb/debian/chawan@0.5.4-1~bpo13%2B1?arch=amd64
+- pkg:deb/debian/chawan@0.5.4-1~bpo13%2B1?arch=i386
+- pkg:deb/debian/chawan@0.5.4-1~bpo13%2B1?arch=ppc64el
