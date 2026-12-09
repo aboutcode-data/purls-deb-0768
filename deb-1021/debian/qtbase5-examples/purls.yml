@@ -16,6 +16,7 @@
 - pkg:deb/debian/qtbase5-examples@5.15.19%2Bdfsg-10?arch=amd64
 - pkg:deb/debian/qtbase5-examples@5.15.19%2Bdfsg-10?arch=armhf
 - pkg:deb/debian/qtbase5-examples@5.15.19%2Bdfsg-10?arch=ppc64el
+- pkg:deb/debian/qtbase5-examples@5.15.19%2Bdfsg-11?arch=s390x
 - pkg:deb/debian/qtbase5-examples@5.15.19%2Bdfsg-6?arch=amd64
 - pkg:deb/debian/qtbase5-examples@5.15.19%2Bdfsg-6?arch=arm64
 - pkg:deb/debian/qtbase5-examples@5.15.19%2Bdfsg-6?arch=armhf

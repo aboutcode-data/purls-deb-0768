@@ -35,3 +35,4 @@
 - pkg:deb/debian/redis-server@8.0.5-1?arch=ppc64el
 - pkg:deb/debian/redis-server@8.0.5-1?arch=riscv64
 - pkg:deb/debian/redis-server@8.0.5-1?arch=s390x
+- pkg:deb/debian/redis-server@8.12.2-1?arch=ppc64el

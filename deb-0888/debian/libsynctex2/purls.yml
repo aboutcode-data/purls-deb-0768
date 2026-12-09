@@ -27,3 +27,4 @@
 - pkg:deb/debian/libsynctex2@2025.20250727.75242%2Bds-5?arch=ppc64el
 - pkg:deb/debian/libsynctex2@2025.20250727.75242%2Bds-5?arch=riscv64
 - pkg:deb/debian/libsynctex2@2025.20250727.75242%2Bds-5?arch=s390x
+- pkg:deb/debian/libsynctex2@2026.20260303.78225%2Bds-6?arch=riscv64
