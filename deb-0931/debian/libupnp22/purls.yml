@@ -10,3 +10,5 @@
 - pkg:deb/debian/libupnp22@22.2.5-1?arch=i386
 - pkg:deb/debian/libupnp22@22.2.5-1?arch=ppc64el
 - pkg:deb/debian/libupnp22@22.2.5-1?arch=riscv64
+- pkg:deb/debian/libupnp22@22.3.0-1?arch=amd64
+- pkg:deb/debian/libupnp22@22.3.0-1?arch=i386
