@@ -15,4 +15,5 @@
 - pkg:deb/debian/libghc-semirings-prof@0.6-4?arch=ppc64el
 - pkg:deb/debian/libghc-semirings-prof@0.6-4?arch=riscv64
 - pkg:deb/debian/libghc-semirings-prof@0.6-4?arch=s390x
+- pkg:deb/debian/libghc-semirings-prof@0.7-1%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-semirings-prof@0.7-1?arch=loong64
