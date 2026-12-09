@@ -6,4 +6,5 @@
 - pkg:deb/debian/libghc-vty-crossplatform-prof@0.4.0.0-1?arch=ppc64el
 - pkg:deb/debian/libghc-vty-crossplatform-prof@0.4.0.0-1?arch=riscv64
 - pkg:deb/debian/libghc-vty-crossplatform-prof@0.4.0.0-1?arch=s390x
+- pkg:deb/debian/libghc-vty-crossplatform-prof@0.4.0.0-2%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-vty-crossplatform-prof@0.4.0.0-2?arch=loong64
