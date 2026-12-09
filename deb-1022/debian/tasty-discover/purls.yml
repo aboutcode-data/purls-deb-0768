@@ -23,5 +23,6 @@
 - pkg:deb/debian/tasty-discover@5.0.2-1%2Bb2?arch=arm64
 - pkg:deb/debian/tasty-discover@5.0.2-1%2Bb2?arch=armhf
 - pkg:deb/debian/tasty-discover@5.0.2-1%2Bb2?arch=i386
+- pkg:deb/debian/tasty-discover@5.0.2-1%2Bb2?arch=ppc64el
 - pkg:deb/debian/tasty-discover@5.0.2-1%2Bb2?arch=s390x
 - pkg:deb/debian/tasty-discover@5.0.2-1?arch=loong64

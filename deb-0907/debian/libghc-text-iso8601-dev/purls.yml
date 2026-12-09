@@ -7,3 +7,4 @@
 - pkg:deb/debian/libghc-text-iso8601-dev@0.1.1-1?arch=riscv64
 - pkg:deb/debian/libghc-text-iso8601-dev@0.1.1-1?arch=s390x
 - pkg:deb/debian/libghc-text-iso8601-dev@0.1.1.2-1%2Bb1?arch=i386
+- pkg:deb/debian/libghc-text-iso8601-dev@0.1.1.2-1%2Bb1?arch=ppc64el
