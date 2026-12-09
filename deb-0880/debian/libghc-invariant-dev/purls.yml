@@ -26,4 +26,5 @@
 - pkg:deb/debian/libghc-invariant-dev@0.6.5-1?arch=arm64
 - pkg:deb/debian/libghc-invariant-dev@0.6.5-1?arch=armhf
 - pkg:deb/debian/libghc-invariant-dev@0.6.5-1?arch=i386
+- pkg:deb/debian/libghc-invariant-dev@0.6.5-1?arch=ppc64el
 - pkg:deb/debian/libghc-invariant-dev@0.6.5-1?arch=s390x

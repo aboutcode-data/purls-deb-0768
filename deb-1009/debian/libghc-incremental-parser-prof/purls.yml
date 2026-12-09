@@ -21,4 +21,5 @@
 - pkg:deb/debian/libghc-incremental-parser-prof@0.5.1-1?arch=s390x
 - pkg:deb/debian/libghc-incremental-parser-prof@0.5.1-2%2Bb3?arch=amd64
 - pkg:deb/debian/libghc-incremental-parser-prof@0.5.1-2%2Bb3?arch=i386
+- pkg:deb/debian/libghc-incremental-parser-prof@0.5.1-2%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-incremental-parser-prof@0.5.1-2%2Bb3?arch=s390x
