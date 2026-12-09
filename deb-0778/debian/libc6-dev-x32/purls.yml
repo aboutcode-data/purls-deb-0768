@@ -12,3 +12,5 @@
 - pkg:deb/debian/libc6-dev-x32@2.42-4?arch=i386
 - pkg:deb/debian/libc6-dev-x32@2.42-5?arch=amd64
 - pkg:deb/debian/libc6-dev-x32@2.42-5?arch=i386
+- pkg:deb/debian/libc6-dev-x32@2.44-4?arch=amd64
+- pkg:deb/debian/libc6-dev-x32@2.44-4?arch=i386

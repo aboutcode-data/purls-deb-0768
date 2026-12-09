@@ -5,3 +5,4 @@
 - pkg:deb/debian/libc6-i386@2.42-13?arch=amd64
 - pkg:deb/debian/libc6-i386@2.42-4?arch=amd64
 - pkg:deb/debian/libc6-i386@2.42-5?arch=amd64
+- pkg:deb/debian/libc6-i386@2.44-4?arch=amd64
