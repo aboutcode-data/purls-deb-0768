@@ -2,5 +2,6 @@
 - pkg:deb/debian/php8.6-phpser@0.11.0-4?arch=arm64
 - pkg:deb/debian/php8.6-phpser@0.11.0-4?arch=armhf
 - pkg:deb/debian/php8.6-phpser@0.11.0-4?arch=i386
+- pkg:deb/debian/php8.6-phpser@0.11.0-4?arch=loong64
 - pkg:deb/debian/php8.6-phpser@0.11.0-4?arch=ppc64el
 - pkg:deb/debian/php8.6-phpser@0.11.0-4?arch=s390x
