@@ -22,7 +22,9 @@
 - pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1%2Bb2?arch=s390x
 - pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1%2Bb3?arch=amd64
 - pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1%2Bb3?arch=arm64
+- pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1%2Bb4?arch=amd64
+- pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1%2Bb4?arch=i386
 - pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1?arch=amd64
 - pkg:deb/debian/libghc-http-reverse-proxy-prof@0.6.2.0-1?arch=arm64
