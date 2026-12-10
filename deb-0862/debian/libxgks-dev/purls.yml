@@ -26,3 +26,5 @@
 - pkg:deb/debian/libxgks-dev@2.6.1%2Bdfsg.2-19?arch=ppc64el
 - pkg:deb/debian/libxgks-dev@2.6.1%2Bdfsg.2-19?arch=riscv64
 - pkg:deb/debian/libxgks-dev@2.6.1%2Bdfsg.2-19?arch=s390x
+- pkg:deb/debian/libxgks-dev@2.6.1%2Bdfsg.2-22?arch=loong64
+- pkg:deb/debian/libxgks-dev@2.6.1%2Bdfsg.2-22?arch=riscv64
