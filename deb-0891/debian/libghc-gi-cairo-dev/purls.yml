@@ -28,3 +28,5 @@
 - pkg:deb/debian/libghc-gi-cairo-dev@1.0.30-2?arch=ppc64el
 - pkg:deb/debian/libghc-gi-cairo-dev@1.0.30-2?arch=riscv64
 - pkg:deb/debian/libghc-gi-cairo-dev@1.0.30-2?arch=s390x
+- pkg:deb/debian/libghc-gi-cairo-dev@1.0.30-3?arch=armhf
+- pkg:deb/debian/libghc-gi-cairo-dev@1.0.30-3?arch=i386
