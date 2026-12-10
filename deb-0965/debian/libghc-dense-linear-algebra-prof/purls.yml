@@ -20,8 +20,10 @@
 - pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-6%2Bb2?arch=armhf
 - pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-6%2Bb2?arch=i386
 - pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-7%2Bb2?arch=arm64
+- pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-7%2Bb2?arch=armhf
 - pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-7%2Bb2?arch=s390x
 - pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-7%2Bb3?arch=amd64
+- pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-7%2Bb3?arch=i386
 - pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-7%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-7?arch=amd64
 - pkg:deb/debian/libghc-dense-linear-algebra-prof@0.1.0.0-7?arch=arm64
