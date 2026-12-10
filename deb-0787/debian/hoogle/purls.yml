@@ -10,6 +10,11 @@
 - pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-2?arch=ppc64el
 - pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-2?arch=riscv64
 - pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-2?arch=s390x
+- pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-3%2Bb4?arch=arm64
+- pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-3%2Bb4?arch=armhf
+- pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-3%2Bb4?arch=i386
+- pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-3%2Bb4?arch=s390x
+- pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-3%2Bb5?arch=amd64
 - pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-3?arch=amd64
 - pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-3?arch=arm64
 - pkg:deb/debian/hoogle@5.0.18.4%2Bdfsg1-3?arch=armhf
