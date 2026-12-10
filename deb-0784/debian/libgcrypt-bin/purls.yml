@@ -20,3 +20,4 @@
 - pkg:deb/debian/libgcrypt-bin@1.12.1-1?arch=loong64
 - pkg:deb/debian/libgcrypt-bin@1.12.1-1?arch=ppc64el
 - pkg:deb/debian/libgcrypt-bin@1.12.1-1?arch=s390x
+- pkg:deb/debian/libgcrypt-bin@1.12.5-1?arch=s390x

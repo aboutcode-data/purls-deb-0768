@@ -29,6 +29,7 @@
 - pkg:deb/debian/libgcrypt20-dev@1.12.1-1?arch=loong64
 - pkg:deb/debian/libgcrypt20-dev@1.12.1-1?arch=ppc64el
 - pkg:deb/debian/libgcrypt20-dev@1.12.1-1?arch=s390x
+- pkg:deb/debian/libgcrypt20-dev@1.12.5-1?arch=s390x
 - pkg:deb/debian/libgcrypt20-dev@1.8.7-6?arch=amd64
 - pkg:deb/debian/libgcrypt20-dev@1.8.7-6?arch=arm64
 - pkg:deb/debian/libgcrypt20-dev@1.8.7-6?arch=armhf
