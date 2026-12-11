@@ -1,0 +1,2 @@
+- pkg:deb/debian/librust-opendal-layer-concurrent-limit-dev@0.59.5-1?arch=arm64
+- pkg:deb/debian/librust-opendal-layer-concurrent-limit-dev@0.59.5-1?arch=armhf

@@ -1,0 +1,2 @@
+- pkg:deb/debian/librust-opendal-layer-retry-dev@0.59.5-1?arch=arm64
+- pkg:deb/debian/librust-opendal-layer-retry-dev@0.59.5-1?arch=armhf

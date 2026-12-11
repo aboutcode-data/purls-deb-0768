@@ -26,3 +26,5 @@
 - pkg:deb/debian/python3-grib@2.1.8-1%2Bb3?arch=ppc64el
 - pkg:deb/debian/python3-grib@2.1.8-1%2Bb3?arch=s390x
 - pkg:deb/debian/python3-grib@2.1.8-1?arch=riscv64
+- pkg:deb/debian/python3-grib@2.1.8-2?arch=loong64
+- pkg:deb/debian/python3-grib@2.1.8-2?arch=s390x

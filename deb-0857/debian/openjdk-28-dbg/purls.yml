@@ -1,2 +1,3 @@
 - pkg:deb/debian/openjdk-28-dbg@28~18ea-1?arch=riscv64
 - pkg:deb/debian/openjdk-28-dbg@28~23ea-1?arch=i386
+- pkg:deb/debian/openjdk-28-dbg@28~28ea-1?arch=arm64
