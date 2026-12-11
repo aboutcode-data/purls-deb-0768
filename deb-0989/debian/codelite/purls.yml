@@ -34,3 +34,6 @@
 - pkg:deb/debian/codelite@17.0.0%2Bdfsg-7?arch=ppc64el
 - pkg:deb/debian/codelite@17.0.0%2Bdfsg-7?arch=riscv64
 - pkg:deb/debian/codelite@17.0.0%2Bdfsg-7?arch=s390x
+- pkg:deb/debian/codelite@17.0.0%2Bdfsg-8?arch=arm64
+- pkg:deb/debian/codelite@17.0.0%2Bdfsg-8?arch=armhf
+- pkg:deb/debian/codelite@17.0.0%2Bdfsg-8?arch=loong64

@@ -1,2 +1,4 @@
 - pkg:deb/debian/libghc-asciidoc-prof@0.1.0.5-1%2Bb1?arch=armhf
 - pkg:deb/debian/libghc-asciidoc-prof@0.1.0.5-1%2Bb1?arch=s390x
+- pkg:deb/debian/libghc-asciidoc-prof@0.1.1.1-1?arch=arm64
+- pkg:deb/debian/libghc-asciidoc-prof@0.1.1.1-1?arch=armhf
