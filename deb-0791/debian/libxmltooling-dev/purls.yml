@@ -26,3 +26,5 @@
 - pkg:deb/debian/libxmltooling-dev@3.3.0-3?arch=ppc64el
 - pkg:deb/debian/libxmltooling-dev@3.3.0-3?arch=riscv64
 - pkg:deb/debian/libxmltooling-dev@3.3.0-3?arch=s390x
+- pkg:deb/debian/libxmltooling-dev@3.3.1-1?arch=loong64
+- pkg:deb/debian/libxmltooling-dev@3.3.1-1?arch=s390x

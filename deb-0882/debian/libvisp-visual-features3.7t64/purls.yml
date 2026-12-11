@@ -1,3 +1,5 @@
+- pkg:deb/debian/libvisp-visual-features3.7t64@3.7.0-18%2Bb1?arch=amd64
+- pkg:deb/debian/libvisp-visual-features3.7t64@3.7.0-18%2Bb1?arch=s390x
 - pkg:deb/debian/libvisp-visual-features3.7t64@3.7.0-18?arch=riscv64
 - pkg:deb/debian/libvisp-visual-features3.7t64@3.7.0-9?arch=amd64
 - pkg:deb/debian/libvisp-visual-features3.7t64@3.7.0-9?arch=arm64
