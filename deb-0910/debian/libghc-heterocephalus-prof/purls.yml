@@ -22,6 +22,7 @@
 - pkg:deb/debian/libghc-heterocephalus-prof@1.0.5.7-4%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-heterocephalus-prof@1.0.5.7-4%2Bb3?arch=i386
 - pkg:deb/debian/libghc-heterocephalus-prof@1.0.5.7-4%2Bb3?arch=ppc64el
+- pkg:deb/debian/libghc-heterocephalus-prof@1.0.5.7-4%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-heterocephalus-prof@1.0.5.7-4?arch=amd64
 - pkg:deb/debian/libghc-heterocephalus-prof@1.0.5.7-4?arch=arm64
 - pkg:deb/debian/libghc-heterocephalus-prof@1.0.5.7-4?arch=armhf

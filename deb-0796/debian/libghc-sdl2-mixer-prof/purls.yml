@@ -6,3 +6,4 @@
 - pkg:deb/debian/libghc-sdl2-mixer-prof@1.2.0.0-4%2Bb3?arch=armel
 - pkg:deb/debian/libghc-sdl2-mixer-prof@1.2.0.0-4%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-sdl2-mixer-prof@1.2.0.0-4%2Bb4?arch=i386
+- pkg:deb/debian/libghc-sdl2-mixer-prof@1.2.0.0-5%2Bb2?arch=s390x

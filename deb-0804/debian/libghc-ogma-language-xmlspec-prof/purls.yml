@@ -5,4 +5,6 @@
 - pkg:deb/debian/libghc-ogma-language-xmlspec-prof@1.10.0-1?arch=ppc64el
 - pkg:deb/debian/libghc-ogma-language-xmlspec-prof@1.10.0-1?arch=riscv64
 - pkg:deb/debian/libghc-ogma-language-xmlspec-prof@1.10.0-1?arch=s390x
+- pkg:deb/debian/libghc-ogma-language-xmlspec-prof@1.16.0-1%2Bb2?arch=amd64
+- pkg:deb/debian/libghc-ogma-language-xmlspec-prof@1.16.0-1%2Bb2?arch=ppc64el
 - pkg:deb/debian/libghc-ogma-language-xmlspec-prof@1.7.0-1?arch=amd64

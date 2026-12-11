@@ -20,6 +20,7 @@
 - pkg:deb/debian/libghc-diagrams-lib-dev@1.4.6.2-1%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-diagrams-lib-dev@1.4.6.2-1%2Bb4?arch=i386
 - pkg:deb/debian/libghc-diagrams-lib-dev@1.5.1-1%2Bb2?arch=amd64
+- pkg:deb/debian/libghc-diagrams-lib-dev@1.5.1-1%2Bb2?arch=s390x
 - pkg:deb/debian/libghc-diagrams-lib-dev@1.5.1-1?arch=amd64
 - pkg:deb/debian/libghc-diagrams-lib-dev@1.5.1-1?arch=arm64
 - pkg:deb/debian/libghc-diagrams-lib-dev@1.5.1-1?arch=armhf

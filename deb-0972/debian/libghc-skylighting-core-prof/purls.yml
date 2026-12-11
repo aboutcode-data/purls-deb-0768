@@ -19,6 +19,7 @@
 - pkg:deb/debian/libghc-skylighting-core-prof@0.14.7-1%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-skylighting-core-prof@0.14.7-1%2Bb4?arch=i386
 - pkg:deb/debian/libghc-skylighting-core-prof@0.14.7-1%2Bb4?arch=ppc64el
+- pkg:deb/debian/libghc-skylighting-core-prof@0.14.7-1%2Bb5?arch=amd64
 - pkg:deb/debian/libghc-skylighting-core-prof@0.14.7-1?arch=amd64
 - pkg:deb/debian/libghc-skylighting-core-prof@0.14.7-1?arch=arm64
 - pkg:deb/debian/libghc-skylighting-core-prof@0.14.7-1?arch=armhf
