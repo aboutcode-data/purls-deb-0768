@@ -39,3 +39,4 @@
 - pkg:deb/debian/fricas@1.3.8-6?arch=mipsel
 - pkg:deb/debian/fricas@1.3.8-6?arch=ppc64el
 - pkg:deb/debian/fricas@1.3.8-6?arch=s390x
+- pkg:deb/debian/fricas@1.4.0-1?arch=loong64
