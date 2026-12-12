@@ -85,3 +85,5 @@
 - pkg:deb/debian/libuno-salhelpergcc3-3t64@27.2.0.0.alpha1-2?arch=loong64
 - pkg:deb/debian/libuno-salhelpergcc3-3t64@27.2.0.0.alpha1-3?arch=loong64
 - pkg:deb/debian/libuno-salhelpergcc3-3t64@27.2.0.0.alpha1-3?arch=s390x
+- pkg:deb/debian/libuno-salhelpergcc3-3t64@27.2.0.0.beta1-1?arch=amd64
+- pkg:deb/debian/libuno-salhelpergcc3-3t64@27.2.0.0.beta1-1?arch=ppc64el
