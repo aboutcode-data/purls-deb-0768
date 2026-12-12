@@ -65,3 +65,4 @@
 - pkg:deb/debian/systemd-container@263~rc1-2?arch=ppc64el
 - pkg:deb/debian/systemd-container@263~rc1-2?arch=s390x
 - pkg:deb/debian/systemd-container@263~rc2-1?arch=riscv64
+- pkg:deb/debian/systemd-container@263~rc3-1?arch=loong64

@@ -48,3 +48,4 @@
 - pkg:deb/debian/rust-analyzer@1.98.1%2Bdfsg1-1~exp1?arch=loong64
 - pkg:deb/debian/rust-analyzer@1.98.1%2Bdfsg1-1~exp1?arch=ppc64el
 - pkg:deb/debian/rust-analyzer@1.98.1%2Bdfsg1-1~exp1?arch=s390x
+- pkg:deb/debian/rust-analyzer@1.99.1%2Bdfsg1-1~bpo13%2B1?arch=ppc64el
