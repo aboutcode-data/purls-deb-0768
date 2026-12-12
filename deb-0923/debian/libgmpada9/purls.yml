@@ -6,3 +6,4 @@
 - pkg:deb/debian/libgmpada9@1.6-4?arch=ppc64el
 - pkg:deb/debian/libgmpada9@1.6-4?arch=riscv64
 - pkg:deb/debian/libgmpada9@1.6-4?arch=s390x
+- pkg:deb/debian/libgmpada9@1.6-5%2Bb2?arch=loong64
