@@ -21,3 +21,4 @@
 - pkg:deb/debian/libghc-hdf5-prof@1.8.15-2%2Bb1?arch=armhf
 - pkg:deb/debian/libghc-hdf5-prof@1.8.15-2%2Bb1?arch=i386
 - pkg:deb/debian/libghc-hdf5-prof@1.8.15-2%2Bb1?arch=s390x
+- pkg:deb/debian/libghc-hdf5-prof@1.8.15-2%2Bb2?arch=loong64

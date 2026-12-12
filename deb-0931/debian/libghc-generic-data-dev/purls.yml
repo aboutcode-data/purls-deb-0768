@@ -23,5 +23,6 @@
 - pkg:deb/debian/libghc-generic-data-dev@1.1.0.2-1%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-generic-data-dev@1.1.0.2-1%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-generic-data-dev@1.1.0.2-1%2Bb3?arch=i386
+- pkg:deb/debian/libghc-generic-data-dev@1.1.0.2-1%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-generic-data-dev@1.1.0.2-1%2Bb3?arch=s390x
 - pkg:deb/debian/libghc-generic-data-dev@1.1.0.2-1?arch=loong64

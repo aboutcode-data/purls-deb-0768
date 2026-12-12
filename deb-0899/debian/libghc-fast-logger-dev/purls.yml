@@ -24,5 +24,6 @@
 - pkg:deb/debian/libghc-fast-logger-dev@3.2.9-1?arch=arm64
 - pkg:deb/debian/libghc-fast-logger-dev@3.2.9-1?arch=armhf
 - pkg:deb/debian/libghc-fast-logger-dev@3.2.9-1?arch=i386
+- pkg:deb/debian/libghc-fast-logger-dev@3.2.9-1?arch=loong64
 - pkg:deb/debian/libghc-fast-logger-dev@3.2.9-1?arch=ppc64el
 - pkg:deb/debian/libghc-fast-logger-dev@3.2.9-1?arch=s390x
