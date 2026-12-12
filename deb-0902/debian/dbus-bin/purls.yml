@@ -23,3 +23,4 @@
 - pkg:deb/debian/dbus-bin@1.16.2-4?arch=ppc64el
 - pkg:deb/debian/dbus-bin@1.16.2-4?arch=riscv64
 - pkg:deb/debian/dbus-bin@1.16.2-4?arch=s390x
+- pkg:deb/debian/dbus-bin@1.16.6-2?arch=loong64
