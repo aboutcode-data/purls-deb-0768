@@ -8,6 +8,7 @@
 - pkg:deb/debian/libghc-hslua-cli-dev@1.4.3-1?arch=s390x
 - pkg:deb/debian/libghc-hslua-cli-dev@1.4.3-2%2Bb2?arch=riscv64
 - pkg:deb/debian/libghc-hslua-cli-dev@1.4.3-2?arch=loong64
+- pkg:deb/debian/libghc-hslua-cli-dev@1.4.4-1%2Bb1?arch=loong64
 - pkg:deb/debian/libghc-hslua-cli-dev@1.4.4-1?arch=amd64
 - pkg:deb/debian/libghc-hslua-cli-dev@1.4.4-1?arch=arm64
 - pkg:deb/debian/libghc-hslua-cli-dev@1.4.4-1?arch=armhf
