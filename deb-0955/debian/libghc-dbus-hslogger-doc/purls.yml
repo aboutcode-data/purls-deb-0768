@@ -2,3 +2,4 @@
 - pkg:deb/debian/libghc-dbus-hslogger-doc@0.1.0.1-3?arch=all
 - pkg:deb/debian/libghc-dbus-hslogger-doc@0.1.0.1-5?arch=all
 - pkg:deb/debian/libghc-dbus-hslogger-doc@0.1.0.1-6?arch=all
+- pkg:deb/debian/libghc-dbus-hslogger-doc@0.1.1.1-1?arch=all

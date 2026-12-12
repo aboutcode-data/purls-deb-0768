@@ -23,4 +23,5 @@
 - pkg:deb/debian/libghc-chunked-data-prof@0.3.1-8%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-chunked-data-prof@0.3.1-8%2Bb3?arch=i386
 - pkg:deb/debian/libghc-chunked-data-prof@0.3.1-8%2Bb3?arch=s390x
+- pkg:deb/debian/libghc-chunked-data-prof@0.3.1-8%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-chunked-data-prof@0.3.1-8?arch=loong64
