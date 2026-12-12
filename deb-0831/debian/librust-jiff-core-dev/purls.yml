@@ -1,1 +1,3 @@
 - pkg:deb/debian/librust-jiff-core-dev@1.1.0-1?arch=riscv64
+- pkg:deb/debian/librust-jiff-core-dev@1.1.1-1?arch=loong64
+- pkg:deb/debian/librust-jiff-core-dev@1.1.1-1?arch=riscv64

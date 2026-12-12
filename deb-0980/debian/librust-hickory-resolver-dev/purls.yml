@@ -13,3 +13,5 @@
 - pkg:deb/debian/librust-hickory-resolver-dev@0.24.4-5?arch=ppc64el
 - pkg:deb/debian/librust-hickory-resolver-dev@0.24.4-5?arch=riscv64
 - pkg:deb/debian/librust-hickory-resolver-dev@0.24.4-5?arch=s390x
+- pkg:deb/debian/librust-hickory-resolver-dev@0.26.4-1?arch=loong64
+- pkg:deb/debian/librust-hickory-resolver-dev@0.26.4-1?arch=riscv64

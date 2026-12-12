@@ -1,0 +1,2 @@
+- pkg:deb/debian/librust-hickory-net-dev@0.26.4-1?arch=loong64
+- pkg:deb/debian/librust-hickory-net-dev@0.26.4-1?arch=riscv64

@@ -20,3 +20,4 @@
 - pkg:deb/debian/rsyslog-clickhouse@8.2610.0-1?arch=loong64
 - pkg:deb/debian/rsyslog-clickhouse@8.2610.0-1?arch=ppc64el
 - pkg:deb/debian/rsyslog-clickhouse@8.2610.0-1?arch=s390x
+- pkg:deb/debian/rsyslog-clickhouse@8.2612.1-1?arch=loong64
