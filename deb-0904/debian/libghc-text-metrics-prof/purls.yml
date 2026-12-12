@@ -19,5 +19,6 @@
 - pkg:deb/debian/libghc-text-metrics-prof@0.3.2-3?arch=ppc64el
 - pkg:deb/debian/libghc-text-metrics-prof@0.3.2-3?arch=riscv64
 - pkg:deb/debian/libghc-text-metrics-prof@0.3.2-3?arch=s390x
+- pkg:deb/debian/libghc-text-metrics-prof@0.3.3-1%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-text-metrics-prof@0.3.3-1%2Bb3?arch=ppc64el
 - pkg:deb/debian/libghc-text-metrics-prof@0.3.3-1?arch=loong64

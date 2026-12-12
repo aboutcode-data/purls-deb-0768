@@ -23,5 +23,6 @@
 - pkg:deb/debian/libghc-unixutils-prof@1.54.3-3%2Bb3?arch=arm64
 - pkg:deb/debian/libghc-unixutils-prof@1.54.3-3%2Bb3?arch=armhf
 - pkg:deb/debian/libghc-unixutils-prof@1.54.3-3%2Bb3?arch=i386
+- pkg:deb/debian/libghc-unixutils-prof@1.54.3-3%2Bb4?arch=loong64
 - pkg:deb/debian/libghc-unixutils-prof@1.54.3-3%2Bb4?arch=ppc64el
 - pkg:deb/debian/libghc-unixutils-prof@1.54.3-3?arch=loong64

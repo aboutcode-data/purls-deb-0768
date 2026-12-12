@@ -20,4 +20,5 @@
 - pkg:deb/debian/libghc-uniplate-dev@1.6.13-3?arch=riscv64
 - pkg:deb/debian/libghc-uniplate-dev@1.6.13-3?arch=s390x
 - pkg:deb/debian/libghc-uniplate-dev@1.6.13-4%2Bb2?arch=ppc64el
+- pkg:deb/debian/libghc-uniplate-dev@1.6.13-4%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-uniplate-dev@1.6.13-4?arch=loong64
