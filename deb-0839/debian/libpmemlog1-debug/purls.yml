@@ -7,3 +7,4 @@
 - pkg:deb/debian/libpmemlog1-debug@1.13.1-1.1%2Bb1?arch=arm64
 - pkg:deb/debian/libpmemlog1-debug@1.13.1-1.1%2Bb1?arch=ppc64el
 - pkg:deb/debian/libpmemlog1-debug@1.13.1-1.1%2Bb1?arch=riscv64
+- pkg:deb/debian/libpmemlog1-debug@1.13.1-2?arch=loong64
