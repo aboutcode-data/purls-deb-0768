@@ -1,1 +1,2 @@
 - pkg:deb/debian/gccgo-17-powerpc64le-linux-gnu@17-20261206-1?arch=ppc64el
+- pkg:deb/debian/gccgo-17-powerpc64le-linux-gnu@17-20261212-1?arch=ppc64el
