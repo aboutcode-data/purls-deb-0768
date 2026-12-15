@@ -27,3 +27,4 @@
 - pkg:deb/debian/python3-rdkit@202609.1-1%2Bb1?arch=arm64
 - pkg:deb/debian/python3-rdkit@202609.1-1%2Bb1?arch=loong64
 - pkg:deb/debian/python3-rdkit@202609.1-1%2Bb1?arch=ppc64el
+- pkg:deb/debian/python3-rdkit@202609.1-4?arch=arm64
