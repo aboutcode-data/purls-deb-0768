@@ -14,3 +14,4 @@
 - pkg:deb/debian/libdxvk-d3d11-0@3.1.1%2Bds-2?arch=riscv64
 - pkg:deb/debian/libdxvk-d3d11-0@3.1.1%2Bds-3?arch=riscv64
 - pkg:deb/debian/libdxvk-d3d11-0@3.2%2Bds-1?arch=riscv64
+- pkg:deb/debian/libdxvk-d3d11-0@3.2.1%2Bds-1?arch=riscv64

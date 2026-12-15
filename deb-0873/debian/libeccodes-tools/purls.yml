@@ -34,3 +34,7 @@
 - pkg:deb/debian/libeccodes-tools@2.50.0-1?arch=s390x
 - pkg:deb/debian/libeccodes-tools@2.50.2-1?arch=riscv64
 - pkg:deb/debian/libeccodes-tools@2.50.2-2?arch=loong64
+- pkg:deb/debian/libeccodes-tools@2.50.2-4?arch=amd64
+- pkg:deb/debian/libeccodes-tools@2.50.2-4?arch=arm64
+- pkg:deb/debian/libeccodes-tools@2.50.2-4?arch=loong64
+- pkg:deb/debian/libeccodes-tools@2.50.2-4?arch=ppc64el
