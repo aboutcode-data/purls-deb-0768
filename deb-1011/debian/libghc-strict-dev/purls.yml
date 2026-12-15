@@ -25,4 +25,5 @@
 - pkg:deb/debian/libghc-strict-dev@0.5.1-2%2Bb3?arch=i386
 - pkg:deb/debian/libghc-strict-dev@0.5.1-2%2Bb3?arch=loong64
 - pkg:deb/debian/libghc-strict-dev@0.5.1-2%2Bb3?arch=ppc64el
+- pkg:deb/debian/libghc-strict-dev@0.5.1-2%2Bb3?arch=riscv64
 - pkg:deb/debian/libghc-strict-dev@0.5.1-2%2Bb3?arch=s390x
