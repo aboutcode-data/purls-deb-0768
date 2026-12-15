@@ -1,1 +1,6 @@
 - pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-1?arch=riscv64
+- pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=amd64
+- pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=arm64
+- pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=armhf
+- pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=i386
+- pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=ppc64el
