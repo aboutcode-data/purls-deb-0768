@@ -19,3 +19,4 @@
 - pkg:deb/debian/geotiff-bin@1.7.4-1?arch=ppc64el
 - pkg:deb/debian/geotiff-bin@1.7.4-1?arch=riscv64
 - pkg:deb/debian/geotiff-bin@1.7.4-1?arch=s390x
+- pkg:deb/debian/geotiff-bin@1.7.4-3?arch=riscv64

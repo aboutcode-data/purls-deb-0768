@@ -44,3 +44,4 @@
 - pkg:deb/debian/librsvg2-tests@2.63.4%2Bdfsg-2?arch=loong64
 - pkg:deb/debian/librsvg2-tests@2.63.4%2Bdfsg-2?arch=ppc64el
 - pkg:deb/debian/librsvg2-tests@2.63.4%2Bdfsg-2?arch=s390x
+- pkg:deb/debian/librsvg2-tests@2.63.4%2Bdfsg-5?arch=riscv64
