@@ -4,3 +4,4 @@
 - pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=armhf
 - pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=i386
 - pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=ppc64el
+- pkg:deb/debian/python3-pyqt6.qtquickcontrols2@6.12.1%2Bdfsg-2?arch=s390x
