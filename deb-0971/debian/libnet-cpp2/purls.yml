@@ -34,3 +34,4 @@
 - pkg:deb/debian/libnet-cpp2@3.2.0-2?arch=ppc64el
 - pkg:deb/debian/libnet-cpp2@3.2.0-2?arch=riscv64
 - pkg:deb/debian/libnet-cpp2@3.2.0-2?arch=s390x
+- pkg:deb/debian/libnet-cpp2@3.2.3-1?arch=riscv64

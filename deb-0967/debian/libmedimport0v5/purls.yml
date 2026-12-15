@@ -41,3 +41,4 @@
 - pkg:deb/debian/libmedimport0v5@4.1.0%2Brepack-9%2Bb1?arch=ppc64el
 - pkg:deb/debian/libmedimport0v5@4.1.0%2Brepack-9%2Bb1?arch=riscv64
 - pkg:deb/debian/libmedimport0v5@4.1.0%2Brepack-9%2Bb1?arch=s390x
+- pkg:deb/debian/libmedimport0v5@6.0.1%2Brepack-3?arch=riscv64
