@@ -23,3 +23,4 @@
 - pkg:deb/debian/libghc-gitit-dev@0.15.1.2%2Bdfsg-2?arch=ppc64el
 - pkg:deb/debian/libghc-gitit-dev@0.15.1.2%2Bdfsg-2?arch=riscv64
 - pkg:deb/debian/libghc-gitit-dev@0.15.1.2%2Bdfsg-2?arch=s390x
+- pkg:deb/debian/libghc-gitit-dev@0.16.1%2Bdfsg-1?arch=loong64
