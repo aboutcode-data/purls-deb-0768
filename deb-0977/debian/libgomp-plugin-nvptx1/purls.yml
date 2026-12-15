@@ -28,3 +28,5 @@
 - pkg:deb/debian/libgomp-plugin-nvptx1@16.2.0-7?arch=arm64
 - pkg:deb/debian/libgomp-plugin-nvptx1@16.2.0-7?arch=ppc64el
 - pkg:deb/debian/libgomp-plugin-nvptx1@17-20261206-1?arch=ppc64el
+- pkg:deb/debian/libgomp-plugin-nvptx1@17-20261212-1?arch=arm64
+- pkg:deb/debian/libgomp-plugin-nvptx1@17-20261212-1?arch=ppc64el

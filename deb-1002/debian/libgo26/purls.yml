@@ -1,2 +1,6 @@
 - pkg:deb/debian/libgo26@17-20261203-1?arch=s390x
 - pkg:deb/debian/libgo26@17-20261206-1?arch=ppc64el
+- pkg:deb/debian/libgo26@17-20261212-1?arch=arm64
+- pkg:deb/debian/libgo26@17-20261212-1?arch=ppc64el
+- pkg:deb/debian/libgo26@17-20261212-1?arch=s390x
+- pkg:deb/debian/libgo26@17-20261212-2?arch=armhf
