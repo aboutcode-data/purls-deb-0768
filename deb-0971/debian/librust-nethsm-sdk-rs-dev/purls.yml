@@ -6,3 +6,4 @@
 - pkg:deb/debian/librust-nethsm-sdk-rs-dev@3.0.0-2?arch=ppc64el
 - pkg:deb/debian/librust-nethsm-sdk-rs-dev@3.0.0-2?arch=riscv64
 - pkg:deb/debian/librust-nethsm-sdk-rs-dev@3.0.0-2?arch=s390x
+- pkg:deb/debian/librust-nethsm-sdk-rs-dev@3.0.0-4?arch=riscv64
