@@ -1,3 +1,4 @@
 - pkg:deb/debian/jsonlint@1.11.0-2?arch=all
+- pkg:deb/debian/jsonlint@1.12.3-2?arch=all
 - pkg:deb/debian/jsonlint@1.8.3-2?arch=all
 - pkg:deb/debian/jsonlint@1.9.0-1?arch=all
