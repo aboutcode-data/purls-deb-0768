@@ -9,3 +9,4 @@
 - pkg:deb/debian/libclamunrar12@1.4.7%2Bds-1?arch=arm64
 - pkg:deb/debian/libclamunrar12@1.4.7%2Bds-1?arch=armhf
 - pkg:deb/debian/libclamunrar12@1.4.7%2Bds-1?arch=loong64
+- pkg:deb/debian/libclamunrar12@1.4.7%2Bds-1?arch=riscv64

@@ -34,3 +34,4 @@
 - pkg:deb/debian/libupower-glib3@1.91.1-1?arch=ppc64el
 - pkg:deb/debian/libupower-glib3@1.91.1-1?arch=riscv64
 - pkg:deb/debian/libupower-glib3@1.91.1-1?arch=s390x
+- pkg:deb/debian/libupower-glib3@1.91.6-1?arch=riscv64

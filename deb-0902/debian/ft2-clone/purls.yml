@@ -37,3 +37,4 @@
 - pkg:deb/debian/ft2-clone@2.30%2Bds-1?arch=loong64
 - pkg:deb/debian/ft2-clone@2.30%2Bds-1?arch=ppc64el
 - pkg:deb/debian/ft2-clone@2.30%2Bds-1?arch=s390x
+- pkg:deb/debian/ft2-clone@2.31%2Bds-1?arch=riscv64
