@@ -15,3 +15,5 @@
 - pkg:deb/debian/gobjc%2B%2B-powerpc64le-linux-gnu@15.2.0-4?arch=ppc64el
 - pkg:deb/debian/gobjc%2B%2B-powerpc64le-linux-gnu@15.2.0-4?arch=s390x
 - pkg:deb/debian/gobjc%2B%2B-powerpc64le-linux-gnu@15.2.0-5?arch=s390x
+- pkg:deb/debian/gobjc%2B%2B-powerpc64le-linux-gnu@16.2.0-2?arch=arm64
+- pkg:deb/debian/gobjc%2B%2B-powerpc64le-linux-gnu@16.2.0-2?arch=ppc64el

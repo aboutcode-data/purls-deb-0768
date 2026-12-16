@@ -18,3 +18,6 @@
 - pkg:deb/debian/gm2-arm-linux-gnueabihf@15.2.0-4?arch=ppc64el
 - pkg:deb/debian/gm2-arm-linux-gnueabihf@15.2.0-4?arch=s390x
 - pkg:deb/debian/gm2-arm-linux-gnueabihf@15.2.0-5?arch=s390x
+- pkg:deb/debian/gm2-arm-linux-gnueabihf@16.2.0-2?arch=arm64
+- pkg:deb/debian/gm2-arm-linux-gnueabihf@16.2.0-2?arch=armhf
+- pkg:deb/debian/gm2-arm-linux-gnueabihf@16.2.0-2?arch=ppc64el

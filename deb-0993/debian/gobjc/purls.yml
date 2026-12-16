@@ -27,3 +27,6 @@
 - pkg:deb/debian/gobjc@15.2.0-4?arch=riscv64
 - pkg:deb/debian/gobjc@15.2.0-4?arch=s390x
 - pkg:deb/debian/gobjc@15.2.0-5?arch=s390x
+- pkg:deb/debian/gobjc@16.2.0-2?arch=arm64
+- pkg:deb/debian/gobjc@16.2.0-2?arch=armhf
+- pkg:deb/debian/gobjc@16.2.0-2?arch=loong64
