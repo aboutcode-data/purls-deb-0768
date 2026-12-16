@@ -14,3 +14,5 @@
 - pkg:deb/debian/gcc-x86-64-linux-gnu@15.2.0-4?arch=ppc64el
 - pkg:deb/debian/gcc-x86-64-linux-gnu@15.2.0-4?arch=s390x
 - pkg:deb/debian/gcc-x86-64-linux-gnu@15.2.0-5?arch=s390x
+- pkg:deb/debian/gcc-x86-64-linux-gnu@16.2.0-2?arch=arm64
+- pkg:deb/debian/gcc-x86-64-linux-gnu@16.2.0-2?arch=ppc64el

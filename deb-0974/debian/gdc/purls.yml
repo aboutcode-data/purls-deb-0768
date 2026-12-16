@@ -27,3 +27,7 @@
 - pkg:deb/debian/gdc@15.2.0-4?arch=riscv64
 - pkg:deb/debian/gdc@15.2.0-4?arch=s390x
 - pkg:deb/debian/gdc@15.2.0-5?arch=s390x
+- pkg:deb/debian/gdc@16.2.0-2?arch=arm64
+- pkg:deb/debian/gdc@16.2.0-2?arch=armhf
+- pkg:deb/debian/gdc@16.2.0-2?arch=loong64
+- pkg:deb/debian/gdc@16.2.0-2?arch=ppc64el
