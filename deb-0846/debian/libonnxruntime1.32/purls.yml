@@ -1,0 +1,4 @@
+- pkg:deb/debian/libonnxruntime1.32@1.32.0%2Bdfsg-1?arch=arm64
+- pkg:deb/debian/libonnxruntime1.32@1.32.0%2Bdfsg-1?arch=armhf
+- pkg:deb/debian/libonnxruntime1.32@1.32.0%2Bdfsg-1?arch=loong64
+- pkg:deb/debian/libonnxruntime1.32@1.32.0%2Bdfsg-1?arch=ppc64el
