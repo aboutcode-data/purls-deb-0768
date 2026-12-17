@@ -5,3 +5,5 @@
 - pkg:deb/debian/gcobol-16-riscv64-linux-gnu@16.1.0-2?arch=riscv64
 - pkg:deb/debian/gcobol-16-riscv64-linux-gnu@16.2.0-4?arch=riscv64
 - pkg:deb/debian/gcobol-16-riscv64-linux-gnu@16.2.0-5?arch=riscv64
+- pkg:deb/debian/gcobol-16-riscv64-linux-gnu@16.2.0-9cross1?arch=amd64
+- pkg:deb/debian/gcobol-16-riscv64-linux-gnu@16.2.0-9cross1?arch=arm64
