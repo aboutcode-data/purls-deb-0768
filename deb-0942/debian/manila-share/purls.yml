@@ -4,3 +4,4 @@
 - pkg:deb/debian/manila-share@21.0.0-1?arch=all
 - pkg:deb/debian/manila-share@21.0.0-2?arch=all
 - pkg:deb/debian/manila-share@23.0.0-4?arch=all
+- pkg:deb/debian/manila-share@23.0.1-2?arch=all

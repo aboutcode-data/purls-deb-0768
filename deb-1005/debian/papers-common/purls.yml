@@ -2,3 +2,4 @@
 - pkg:deb/debian/papers-common@49.2-1?arch=all
 - pkg:deb/debian/papers-common@49.2-2?arch=all
 - pkg:deb/debian/papers-common@49.8-2?arch=all
+- pkg:deb/debian/papers-common@51.1-1?arch=all
