@@ -4,3 +4,4 @@
 - pkg:deb/debian/gcobol-for-host@15.2.0-4?arch=riscv64
 - pkg:deb/debian/gcobol-for-host@16.2.0-2?arch=arm64
 - pkg:deb/debian/gcobol-for-host@16.2.0-2?arch=ppc64el
+- pkg:deb/debian/gcobol-for-host@16.2.0-2?arch=riscv64
