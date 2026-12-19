@@ -19,3 +19,5 @@
 - pkg:deb/debian/ruby-yajl@1.4.3-1%2Bb5?arch=ppc64el
 - pkg:deb/debian/ruby-yajl@1.4.3-1%2Bb5?arch=s390x
 - pkg:deb/debian/ruby-yajl@1.4.3-1%2Bb6?arch=arm64
+- pkg:deb/debian/ruby-yajl@1.4.4-2?arch=riscv64
+- pkg:deb/debian/ruby-yajl@1.4.4-2?arch=s390x
