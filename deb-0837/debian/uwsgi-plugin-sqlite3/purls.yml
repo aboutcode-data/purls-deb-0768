@@ -19,6 +19,7 @@
 - pkg:deb/debian/uwsgi-plugin-sqlite3@2.0.28-9?arch=ppc64el
 - pkg:deb/debian/uwsgi-plugin-sqlite3@2.0.28-9?arch=riscv64
 - pkg:deb/debian/uwsgi-plugin-sqlite3@2.0.28-9?arch=s390x
+- pkg:deb/debian/uwsgi-plugin-sqlite3@2.0.31-10?arch=riscv64
 - pkg:deb/debian/uwsgi-plugin-sqlite3@2.0.31-1?arch=amd64
 - pkg:deb/debian/uwsgi-plugin-sqlite3@2.0.31-1?arch=arm64
 - pkg:deb/debian/uwsgi-plugin-sqlite3@2.0.31-1?arch=armhf
