@@ -21,3 +21,7 @@
 - pkg:deb/debian/r-bioc-edger@4.4.2%2Bdfsg-1?arch=ppc64el
 - pkg:deb/debian/r-bioc-edger@4.4.2%2Bdfsg-1?arch=riscv64
 - pkg:deb/debian/r-bioc-edger@4.4.2%2Bdfsg-1?arch=s390x
+- pkg:deb/debian/r-bioc-edger@5.0.1%2Bdfsg-1?arch=amd64
+- pkg:deb/debian/r-bioc-edger@5.0.1%2Bdfsg-1?arch=arm64
+- pkg:deb/debian/r-bioc-edger@5.0.1%2Bdfsg-1?arch=loong64
+- pkg:deb/debian/r-bioc-edger@5.0.1%2Bdfsg-1?arch=ppc64el
