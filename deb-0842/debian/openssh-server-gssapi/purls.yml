@@ -6,3 +6,8 @@
 - pkg:deb/debian/openssh-server-gssapi@10.6p2-1~bpo13%2B1?arch=arm64
 - pkg:deb/debian/openssh-server-gssapi@10.6p2-1~bpo13%2B1?arch=armel
 - pkg:deb/debian/openssh-server-gssapi@10.6p2-1~bpo13%2B1?arch=armhf
+- pkg:deb/debian/openssh-server-gssapi@10.6p2-2?arch=amd64
+- pkg:deb/debian/openssh-server-gssapi@10.6p2-2?arch=i386
+- pkg:deb/debian/openssh-server-gssapi@10.6p2-2?arch=loong64
+- pkg:deb/debian/openssh-server-gssapi@10.6p2-2?arch=ppc64el
+- pkg:deb/debian/openssh-server-gssapi@10.6p2-2?arch=s390x
