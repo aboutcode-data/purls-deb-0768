@@ -26,3 +26,5 @@
 - pkg:deb/debian/libpam-cgfs@6.0.5-1?arch=ppc64el
 - pkg:deb/debian/libpam-cgfs@6.0.5-1?arch=riscv64
 - pkg:deb/debian/libpam-cgfs@6.0.5-1?arch=s390x
+- pkg:deb/debian/libpam-cgfs@7.0.0-3%2Bb1?arch=amd64
+- pkg:deb/debian/libpam-cgfs@7.0.0-3%2Bb1?arch=i386
