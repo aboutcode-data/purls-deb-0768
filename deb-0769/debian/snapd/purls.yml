@@ -24,3 +24,7 @@
 - pkg:deb/debian/snapd@2.71-3%2Bb1?arch=ppc64el
 - pkg:deb/debian/snapd@2.71-3%2Bb1?arch=s390x
 - pkg:deb/debian/snapd@2.71-3?arch=riscv64
+- pkg:deb/debian/snapd@2.77.1-2%2Bb1?arch=amd64
+- pkg:deb/debian/snapd@2.77.1-2%2Bb1?arch=i386
+- pkg:deb/debian/snapd@2.77.1-2%2Bb1?arch=ppc64el
+- pkg:deb/debian/snapd@2.77.1-2%2Bb1?arch=s390x

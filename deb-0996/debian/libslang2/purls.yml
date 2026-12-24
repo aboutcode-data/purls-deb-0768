@@ -26,6 +26,9 @@
 - pkg:deb/debian/libslang2@2.3.3-5%2Bb3?arch=ppc64el
 - pkg:deb/debian/libslang2@2.3.3-5%2Bb3?arch=riscv64
 - pkg:deb/debian/libslang2@2.3.3-5%2Bb3?arch=s390x
+- pkg:deb/debian/libslang2@2.3.3-6%2Bb1?arch=amd64
+- pkg:deb/debian/libslang2@2.3.3-6%2Bb1?arch=i386
+- pkg:deb/debian/libslang2@2.3.3-6%2Bb1?arch=s390x
 - pkg:deb/debian/libslang2@2.3.3-7?arch=amd64
 - pkg:deb/debian/libslang2@2.3.3-7?arch=arm64
 - pkg:deb/debian/libslang2@2.3.3-7?arch=armhf
