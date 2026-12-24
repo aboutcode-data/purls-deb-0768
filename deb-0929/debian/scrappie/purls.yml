@@ -16,6 +16,9 @@
 - pkg:deb/debian/scrappie@1.4.2-8%2Bb8?arch=i386
 - pkg:deb/debian/scrappie@1.4.2-8%2Bb8?arch=ppc64el
 - pkg:deb/debian/scrappie@1.4.2-8%2Bb8?arch=s390x
+- pkg:deb/debian/scrappie@1.4.2-9%2Bb3?arch=amd64
+- pkg:deb/debian/scrappie@1.4.2-9%2Bb3?arch=i386
+- pkg:deb/debian/scrappie@1.4.2-9%2Bb3?arch=s390x
 - pkg:deb/debian/scrappie@1.4.2-9?arch=amd64
 - pkg:deb/debian/scrappie@1.4.2-9?arch=arm64
 - pkg:deb/debian/scrappie@1.4.2-9?arch=armhf

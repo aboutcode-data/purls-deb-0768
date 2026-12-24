@@ -1,4 +1,6 @@
 - pkg:deb/debian/rust-analyzer@1.100.1%2Bdfsg1-1~exp3?arch=s390x
+- pkg:deb/debian/rust-analyzer@1.100.1%2Bdfsg1-1~exp4?arch=amd64
+- pkg:deb/debian/rust-analyzer@1.100.1%2Bdfsg1-1~exp4?arch=ppc64el
 - pkg:deb/debian/rust-analyzer@1.85.0%2Bdfsg3-1?arch=amd64
 - pkg:deb/debian/rust-analyzer@1.85.0%2Bdfsg3-1?arch=arm64
 - pkg:deb/debian/rust-analyzer@1.85.0%2Bdfsg3-1?arch=armel
