@@ -16,3 +16,4 @@
 - pkg:deb/debian/libcoq-unimath@20250923-2?arch=arm64
 - pkg:deb/debian/libcoq-unimath@20250923-2?arch=ppc64el
 - pkg:deb/debian/libcoq-unimath@20250923-2?arch=s390x
+- pkg:deb/debian/libcoq-unimath@20261202-1?arch=i386
