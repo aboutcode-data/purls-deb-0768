@@ -35,3 +35,4 @@
 - pkg:deb/debian/busybox-static@1.37.0-7?arch=ppc64el
 - pkg:deb/debian/busybox-static@1.37.0-7?arch=riscv64
 - pkg:deb/debian/busybox-static@1.37.0-7?arch=s390x
+- pkg:deb/debian/busybox-static@1.38.0-3%2Bb3?arch=riscv64

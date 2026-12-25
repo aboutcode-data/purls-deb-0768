@@ -20,3 +20,4 @@
 - pkg:deb/debian/libext2fs2t64@1.47.3~rc3-1?arch=ppc64el
 - pkg:deb/debian/libext2fs2t64@1.47.3~rc3-1?arch=riscv64
 - pkg:deb/debian/libext2fs2t64@1.47.3~rc3-1?arch=s390x
+- pkg:deb/debian/libext2fs2t64@1.47.4-1%2Bb4?arch=riscv64

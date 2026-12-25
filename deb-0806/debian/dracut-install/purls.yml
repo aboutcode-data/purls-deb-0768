@@ -66,3 +66,4 @@
 - pkg:deb/debian/dracut-install@113-7?arch=ppc64el
 - pkg:deb/debian/dracut-install@113-7?arch=riscv64
 - pkg:deb/debian/dracut-install@113-7?arch=s390x
+- pkg:deb/debian/dracut-install@113-8?arch=s390x
