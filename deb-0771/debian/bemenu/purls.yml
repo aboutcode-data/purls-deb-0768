@@ -15,3 +15,4 @@
 - pkg:deb/debian/bemenu@0.6.15%2Bdfsg-1%2Bb4?arch=ppc64el
 - pkg:deb/debian/bemenu@0.6.15%2Bdfsg-1%2Bb4?arch=riscv64
 - pkg:deb/debian/bemenu@0.6.15%2Bdfsg-1%2Bb4?arch=s390x
+- pkg:deb/debian/bemenu@0.6.23%2Bdfsg-2?arch=riscv64

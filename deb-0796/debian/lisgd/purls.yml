@@ -9,3 +9,4 @@
 - pkg:deb/debian/lisgd@0.3.7-1?arch=mipsel
 - pkg:deb/debian/lisgd@0.3.7-1?arch=ppc64el
 - pkg:deb/debian/lisgd@0.3.7-1?arch=s390x
+- pkg:deb/debian/lisgd@0.4.0-1?arch=riscv64
