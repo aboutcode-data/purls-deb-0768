@@ -15,3 +15,4 @@
 - pkg:deb/debian/wvkbd@0.15-1?arch=ppc64el
 - pkg:deb/debian/wvkbd@0.15-1?arch=riscv64
 - pkg:deb/debian/wvkbd@0.15-1?arch=s390x
+- pkg:deb/debian/wvkbd@0.21-1?arch=riscv64

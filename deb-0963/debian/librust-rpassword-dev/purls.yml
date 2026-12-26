@@ -26,3 +26,4 @@
 - pkg:deb/debian/librust-rpassword-dev@7.4.0-1?arch=ppc64el
 - pkg:deb/debian/librust-rpassword-dev@7.4.0-1?arch=riscv64
 - pkg:deb/debian/librust-rpassword-dev@7.4.0-1?arch=s390x
+- pkg:deb/debian/librust-rpassword-dev@7.5.5-2?arch=riscv64
