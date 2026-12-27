@@ -6,3 +6,4 @@
 - pkg:deb/debian/librcsb-core-wrapper0t64@1.005-13%2Bb1?arch=ppc64el
 - pkg:deb/debian/librcsb-core-wrapper0t64@1.005-13%2Bb1?arch=riscv64
 - pkg:deb/debian/librcsb-core-wrapper0t64@1.005-13%2Bb1?arch=s390x
+- pkg:deb/debian/librcsb-core-wrapper0t64@1.005-15%2Bb2?arch=riscv64

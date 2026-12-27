@@ -22,3 +22,6 @@
 - pkg:deb/debian/aranym@2.1.0-2?arch=loong64
 - pkg:deb/debian/aranym@2.1.0-2?arch=ppc64el
 - pkg:deb/debian/aranym@2.1.0-2?arch=s390x
+- pkg:deb/debian/aranym@2.3.0-1?arch=amd64
+- pkg:deb/debian/aranym@2.3.0-1?arch=i386
+- pkg:deb/debian/aranym@2.3.0-1?arch=loong64
