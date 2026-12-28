@@ -4,3 +4,4 @@
 - pkg:deb/debian/libgradle-plugins-java@4.4.1-22?arch=all
 - pkg:deb/debian/libgradle-plugins-java@4.7-1?arch=all
 - pkg:deb/debian/libgradle-plugins-java@4.9-1?arch=all
+- pkg:deb/debian/libgradle-plugins-java@6.9.4-1?arch=all
