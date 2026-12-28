@@ -16,3 +16,4 @@
 - pkg:deb/debian/supercollider-ide@3.13.0%2Brepack-3?arch=arm64
 - pkg:deb/debian/supercollider-ide@3.13.0%2Brepack-3?arch=armhf
 - pkg:deb/debian/supercollider-ide@3.13.0%2Brepack-3?arch=i386
+- pkg:deb/debian/supercollider-ide@3.14.1%2Brepack2-1%2Bb3?arch=riscv64
