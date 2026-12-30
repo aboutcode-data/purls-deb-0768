@@ -13,3 +13,4 @@
 - pkg:deb/debian/libwvstreams4.6t64-extras@4.6.1-19?arch=ppc64el
 - pkg:deb/debian/libwvstreams4.6t64-extras@4.6.1-19?arch=riscv64
 - pkg:deb/debian/libwvstreams4.6t64-extras@4.6.1-19?arch=s390x
+- pkg:deb/debian/libwvstreams4.6t64-extras@4.6.1-20?arch=riscv64
