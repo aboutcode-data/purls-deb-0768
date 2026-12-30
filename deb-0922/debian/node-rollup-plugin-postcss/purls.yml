@@ -1,1 +1,2 @@
 - pkg:deb/debian/node-rollup-plugin-postcss@4.0.2-2?arch=all
+- pkg:deb/debian/node-rollup-plugin-postcss@4.0.2-3?arch=all
