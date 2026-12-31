@@ -19,3 +19,4 @@
 - pkg:deb/debian/libhiredis-dev@1.2.0-6%2Bb3?arch=ppc64el
 - pkg:deb/debian/libhiredis-dev@1.2.0-6%2Bb3?arch=riscv64
 - pkg:deb/debian/libhiredis-dev@1.2.0-6%2Bb3?arch=s390x
+- pkg:deb/debian/libhiredis-dev@1.2.0-6%2Bb8?arch=riscv64

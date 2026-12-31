@@ -10,6 +10,7 @@
 - pkg:deb/debian/libpam-ssh@2.3%2Bds-8?arch=ppc64el
 - pkg:deb/debian/libpam-ssh@2.3%2Bds-8?arch=riscv64
 - pkg:deb/debian/libpam-ssh@2.3%2Bds-8?arch=s390x
+- pkg:deb/debian/libpam-ssh@2.3%2Bds-9%2Bb1?arch=riscv64
 - pkg:deb/debian/libpam-ssh@2.3%2Bds-9?arch=amd64
 - pkg:deb/debian/libpam-ssh@2.3%2Bds-9?arch=arm64
 - pkg:deb/debian/libpam-ssh@2.3%2Bds-9?arch=armhf
