@@ -5,6 +5,7 @@
 - pkg:deb/debian/libntirpc-dev@15.11-1?arch=loong64
 - pkg:deb/debian/libntirpc-dev@15.11-1?arch=ppc64el
 - pkg:deb/debian/libntirpc-dev@15.11-1?arch=s390x
+- pkg:deb/debian/libntirpc-dev@15.11-3%2Bb1?arch=riscv64
 - pkg:deb/debian/libntirpc-dev@15.2-3?arch=amd64
 - pkg:deb/debian/libntirpc-dev@15.2-3?arch=arm64
 - pkg:deb/debian/libntirpc-dev@15.2-3?arch=armhf

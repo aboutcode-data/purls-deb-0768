@@ -17,6 +17,7 @@
 - pkg:deb/debian/osslsigncode@2.13-1?arch=ppc64el
 - pkg:deb/debian/osslsigncode@2.13-1?arch=riscv64
 - pkg:deb/debian/osslsigncode@2.13-1?arch=s390x
+- pkg:deb/debian/osslsigncode@2.16-1%2Bb1?arch=riscv64
 - pkg:deb/debian/osslsigncode@2.5-4?arch=amd64
 - pkg:deb/debian/osslsigncode@2.5-4?arch=arm64
 - pkg:deb/debian/osslsigncode@2.5-4?arch=armel
