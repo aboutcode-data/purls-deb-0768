@@ -28,4 +28,9 @@
 - pkg:deb/debian/ovn-common@26.03.0~git20260216.b543a88-3?arch=ppc64el
 - pkg:deb/debian/ovn-common@26.03.0~git20260216.b543a88-3?arch=riscv64
 - pkg:deb/debian/ovn-common@26.03.0~git20260216.b543a88-3?arch=s390x
+- pkg:deb/debian/ovn-common@26.03.3-4%2Bb1?arch=amd64
+- pkg:deb/debian/ovn-common@26.03.3-4%2Bb1?arch=arm64
+- pkg:deb/debian/ovn-common@26.03.3-4%2Bb1?arch=loong64
+- pkg:deb/debian/ovn-common@26.03.3-4%2Bb1?arch=ppc64el
+- pkg:deb/debian/ovn-common@26.03.3-4%2Bb1?arch=s390x
 - pkg:deb/debian/ovn-common@26.03.3-4?arch=riscv64
