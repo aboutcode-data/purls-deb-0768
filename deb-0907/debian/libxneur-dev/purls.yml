@@ -21,4 +21,5 @@
 - pkg:deb/debian/libxneur-dev@0.20.0-4?arch=i386
 - pkg:deb/debian/libxneur-dev@0.20.0-4?arch=loong64
 - pkg:deb/debian/libxneur-dev@0.20.0-4?arch=ppc64el
+- pkg:deb/debian/libxneur-dev@0.20.0-4?arch=riscv64
 - pkg:deb/debian/libxneur-dev@0.20.0-4?arch=s390x
